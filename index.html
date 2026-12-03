@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Benaini · Dirección audiovisual, diseño gráfico y dirección de arte</title>
+<meta name="description" content="Portfolio de Mohammed Benaini. Guion y dirección audiovisual, diseño gráfico y dirección de arte: spots, identidades y casos con el proceso explicado.">
+<meta name="theme-color" content="#0E0E0E">
+<!-- Versión de prueba: oculta a buscadores. Se quita al hacerla pública del todo. -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Mohammed Benaini · Audiovisual, diseño gráfico y dirección de arte">
+<meta property="og:description" content="Spots, identidad y dirección de arte, con el proceso de cada proyecto explicado.">
+<!-- Al publicar en dominio propio: og:image y canonical con la URL absoluta. -->
+<meta property="og:image" content="media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230E0E0E'/%3E%3Crect x='12' y='46' width='40' height='5' fill='%23C8301F'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial Narrow,Helvetica Neue,Arial,sans-serif' font-weight='800' font-size='30' textLength='40' lengthAdjust='spacingAndGlyphs' fill='%23F0EDE6'%3EMB%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="media/hero-reel-hd.jpg" media="(min-aspect-ratio: 5/8)">
+<link rel="preload" as="image" href="media/hero-reel-v-hd.jpg" media="(max-aspect-ratio: 5/8)">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mohammed Benaini","email":"mailto:benaini.cm@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Murcia","addressCountry":"ES"},"knowsAbout":["Dirección audiovisual","Guion","Diseño gráfico","Dirección de arte"],"sameAs":["https://www.instagram.com/m.benaini/"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* VOICE: cinematográfica, sobria, cálida.
+   IDEA: una sala a oscuras donde el trabajo ocupa toda la pantalla.
+   PICTURE: paneles a sangre preparados para loops mudos de cada spot; retrato en blanco y negro.
+   COLOUR and TYPE: negro #0E0E0E, hueso #F0EDE6, rojo #C8301F; Instrument Serif + Archivo estrecha.
+   LAYOUT: portada a pantalla completa, columna editorial desplazada, paneles de trabajo apilados, fichas desde datos. */
+:root{color-scheme:dark;--bg:#0E0E0E;--ink:#F0EDE6;--dim:rgba(240,237,230,.5);--soft:rgba(240,237,230,.8);--lab:rgba(240,237,230,.76);--line:rgba(240,237,230,.1);--red:#C8301F;--red2:#F0503F;--pad:clamp(16px,4.5vw,72px);--off:clamp(0px,calc(24vw - 100px),360px);--serif:'Instrument Serif',Georgia,'Times New Roman',serif;--sans:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+::selection{background:var(--red);color:#fff}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* Vídeos decorativos: sin el botón de reproducir que iOS pinta en modo de bajo consumo. */
+video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
+.lab{font-size:12.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--lab)}
+.red{color:var(--red2)}
+.serif{font-family:var(--serif);font-weight:400}
+.it{font-style:italic}
+.fade{color:var(--dim)}
+.lead2{display:flex;flex-wrap:wrap;align-items:flex-end;gap:28px clamp(40px,6vw,96px)}
+.lead2>div{flex:1 1 420px}
+.lead2 .ctx{flex:1 1 300px;max-width:52ch;margin:0;font-size:17px;line-height:1.7;color:rgba(240,237,230,.84)}
+.grp span+span{color:rgba(240,237,230,.6)}
+/* Portada con un solo foco: saludo, titular y acción. El índice de proyectos se reduce al que suena, junto a la barra. */
+.reel-ix{display:none!important}
+@media(min-width:701px){
+  .hero .hero-foot{display:flex;align-items:center;gap:20px}
+  .hero .hero-bar{flex:1;order:2}
+  .hero-foot .now{order:1;display:inline-flex;align-items:center;gap:14px;height:32px;color:rgba(240,237,230,.86);text-decoration:none;white-space:nowrap;font-size:14px;letter-spacing:0;text-transform:none}
+  .hero-foot .now:hover{color:var(--ink)}
+  .hero-foot .now .t{transition:opacity .25s ease}
+  .hero-foot .now.is-swapping .t{opacity:0}
+  .hero .hero-in{padding-bottom:clamp(40px,7vh,84px)}
+}
+.caps{padding-block:clamp(64px,8vw,128px) clamp(40px,5vw,72px)}
+.caps>h2{margin:0 0 clamp(18px,2vw,28px)}
+.caps-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(240,237,230,.16)}
+.cap{padding:clamp(22px,2.4vw,34px) clamp(20px,2.4vw,40px) 6px 0}
+.cap+.cap{padding-left:clamp(20px,2.4vw,40px);border-left:1px solid rgba(240,237,230,.1)}
+.cap>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:default}
+.cap>summary::-webkit-details-marker{display:none}
+.cap>summary b{font-weight:400;font-size:clamp(30px,2.7vw,44px);line-height:1;letter-spacing:-.035em}
+.cap .pl{display:none}
+.cap ul{margin:clamp(18px,2vw,26px) 0 0;padding:0;list-style:none}
+.cap li{padding:7px 0;font-size:15px;line-height:1.45;color:rgba(240,237,230,.8)}
+.cap-go{display:inline-flex;flex-wrap:wrap;gap:4px 10px;margin-top:14px;padding-block:10px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:none}
+.cap-go span{color:var(--red2);transition:transform .3s ease}
+@media(hover:hover){.cap-go:hover span{transform:translateX(4px)}}
+@media(max-width:900px){
+  .caps-g{grid-template-columns:1fr}
+  .cap,.cap+.cap{padding:0;border-left:0;border-bottom:1px solid rgba(240,237,230,.12)}
+  .cap>summary{min-height:72px;cursor:pointer}
+  .cap>summary b{font-size:30px}
+  .cap .pl{display:block;position:relative;flex:0 0 auto;width:36px;height:36px;border:1px solid rgba(240,237,230,.32);border-radius:50%;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+  .cap .pl::before,.cap .pl::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;margin:-.75px 0 0 -6px;background:var(--ink)}
+  .cap .pl::after{transform:rotate(90deg)}
+  .cap[open] .pl{transform:rotate(45deg);background:var(--red);border-color:var(--red)}
+  .cap ul{margin:0}
+  .cap-go{margin:4px 0 14px}
+}
+.end-in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px 32px}
+.talk{display:inline-flex;flex-wrap:wrap;gap:0 10px;padding-block:10px;font-size:16px;color:var(--ink);text-decoration:none}
+.talk .m{text-decoration:underline;text-decoration-color:rgba(240,237,230,.35);text-underline-offset:4px;transition:text-decoration-color .3s}
+.talk:hover .m{text-decoration-color:var(--red2)}
+.fmail{text-transform:none;letter-spacing:.04em;text-decoration:none}
+.fmail:hover{text-decoration:underline}
+/* Menos texto a la vista: el detalle de cada caso queda plegado bajo «Cómo lo hice». */
+.idea .quote{max-width:22ch;font-size:clamp(34px,4.4vw,64px)}
+.more{margin-top:clamp(28px,3.4vw,48px)}
+.more>summary{list-style:none;display:inline-flex;align-items:center;gap:14px;min-height:46px;padding:0 10px 0 22px;border:1px solid rgba(240,237,230,.3);border-radius:999px;font-size:12.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--ink);cursor:pointer;user-select:none;transition:background-color .3s ease,border-color .3s ease}
+.more>summary::-webkit-details-marker{display:none}
+.more>summary .pl{position:relative;width:28px;height:28px;border-radius:50%;background:var(--red);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.more>summary .pl::before,.more>summary .pl::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;margin:-.75px 0 0 -5.5px;background:#fff}
+.more>summary .pl::after{transform:rotate(90deg)}
+.more[open]>summary .pl{transform:rotate(45deg)}
+@media(hover:hover){.more>summary:hover{background:rgba(240,237,230,.08);border-color:rgba(240,237,230,.6)}}
+.more-in{padding-top:clamp(32px,3.6vw,56px)}
+.more[open] .more-in{animation:moreIn .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes moreIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.more[open] .more-in{animation:none}.more>summary .pl{transition:none}}
+.more .story{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px clamp(28px,4vw,64px)}
+.more .story i{display:none}
+.more-h{margin:clamp(40px,4.4vw,64px) 0 22px!important}
+.more-t{margin:0 0 10px;font-size:clamp(26px,2.6vw,36px);line-height:1.1}
+.dec h4{margin:0;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1}
+@media(min-width:760px){.sec .frames{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+p,li,dd,figcaption,.lede{text-wrap:pretty}
+.wrap{padding-inline:var(--pad)}
+.col{margin-left:var(--off)}
+[hidden]{display:none!important}
+
+/* cabecera */
+.top{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;gap:26px;padding:10px var(--pad);border-bottom:1px solid transparent;transition:background-color .4s ease,border-color .4s ease}
+.top.solid{background:rgba(14,14,14,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-color:var(--line)}
+.brand{margin-right:auto;padding:10px 0;text-decoration:none;font-weight:650;font-size:17px;letter-spacing:-.015em}
+.menu{display:flex;gap:26px}
+.menu a{padding:14px 0;text-decoration:none;font-size:15px;letter-spacing:-.005em;opacity:.82;transition:opacity .2s ease}
+.menu a:hover{opacity:1}
+.cta{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:8px;background:var(--red);color:#fff;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:-.005em;transition:background-color .3s}
+.cta:hover{background:#DD3A28;color:#fff}
+.burger{display:none;min-height:44px;padding:0 4px;background:none;border:0;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+@media(max-width:720px){
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:6px var(--pad) 18px;background:#0E0E0E;border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .menu a{padding:14px 0;border-top:1px solid var(--line)}
+  .burger{display:inline-flex;align-items:center}
+  .top{gap:14px}
+}
+
+/* portada */
+.hero{position:relative;height:100svh;min-height:620px;max-height:1100px;overflow:hidden;display:grid;grid-template-rows:1fr auto}
+.hero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+/* El vídeo, a plena luz: solo se oscurece arriba (menú) y abajo a la izquierda, debajo del titular. */
+.hero .veil{position:absolute;inset:0;background:radial-gradient(ellipse 68% 84% at 0% 100%,rgba(8,8,8,.62),rgba(8,8,8,.4) 46%,rgba(8,8,8,0) 80%),linear-gradient(to bottom,rgba(8,8,8,.4) 0%,rgba(8,8,8,0) 15%,rgba(8,8,8,0) 46%,rgba(10,10,10,.34) 70%,rgba(12,12,12,.78) 90%,rgba(14,14,14,.95) 100%)}
+/* Lectura en una sola columna (saludo → titular → frase → acción) y el vídeo libre arriba y a la derecha. */
+.hero-in{position:relative;align-self:end;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:40px;padding:110px var(--pad) clamp(28px,4.4vh,52px)}
+.hero-copy{position:relative;isolation:isolate;max-width:none}
+/* Sombra suave que viaja con el texto: lo despega del vídeo en cualquier fotograma y tamaño. */
+.hero-copy::before{content:"";position:absolute;z-index:-1;inset:-22% -30% -16% -14%;background:radial-gradient(closest-side,rgba(6,6,6,.56),rgba(6,6,6,.3) 60%,rgba(6,6,6,0));pointer-events:none}
+/* Titular en dos tonos, como una frase dicha en dos tiempos: lo que importa en claro y firme
+   («Tu idea merece más»), el resto en gris y ligero. Grotesca de lectura, minúsculas de frase, interletraje cerrado. */
+.hl{margin:0;font-weight:400;font-size:clamp(42px,min(5.6vw,10.5vh),96px);line-height:1.02;letter-spacing:-.038em;text-wrap:balance}
+.hl .a{font-weight:600;color:var(--ink)}
+.hl .b{color:rgba(240,237,230,.62)}
+.hl .a,.hl .b{display:block}
+.hl{position:relative}
+.hl::before{content:"";position:absolute;z-index:-1;inset:-38% -14% -30% -8%;background:radial-gradient(closest-side,rgba(6,6,6,.6),rgba(6,6,6,.4) 55%,rgba(6,6,6,0));pointer-events:none}
+/* Saludo debajo, como entradilla: primero se lee la frase, luego quién la firma. */
+.kick{position:relative;width:max-content;max-width:100%;margin:clamp(18px,2.4vh,26px) 0 0;font-size:clamp(16px,1.2vw,18px);line-height:1.5;color:rgba(240,237,230,.78);text-shadow:0 1px 14px rgba(0,0,0,.45)}
+.kick b{font-weight:600;color:var(--ink)}
+.kick::before{content:"";position:absolute;z-index:-1;inset:-55% -18% -55% -10%;background:radial-gradient(closest-side,rgba(6,6,6,.62),rgba(6,6,6,.38) 55%,rgba(6,6,6,0));pointer-events:none}
+/* Entrada sutil y una sola vez: cada línea aparece desde el desenfoque con un desplazamiento mínimo. */
+@keyframes t-safe{to{opacity:1}}
+@keyframes in-safe{to{opacity:1;transform:none;filter:none}}
+.js .hero-copy .an{opacity:0;transform:translateY(12px);filter:blur(8px);animation:in-safe 0s 2.4s forwards}
+.hero-copy.show .an{opacity:1;transform:none;filter:none;animation:none;transition:opacity 1.2s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1),filter 1.2s cubic-bezier(.2,.7,.2,1),background-color .3s ease;transition-delay:calc(var(--d,0) * 1ms),calc(var(--d,0) * 1ms),calc(var(--d,0) * 1ms),0s}
+.hero-sub{margin:clamp(20px,2.6vh,30px) 0 0;max-width:42ch;font-size:clamp(17px,1.3vw,20px);line-height:1.5;color:rgba(240,237,230,.88);text-wrap:balance}
+.btn.solid{gap:10px;margin-top:clamp(22px,3vh,34px);min-height:48px;padding:0 22px;border-color:var(--ink);background:var(--ink);color:#0E0E0E;font-weight:600}
+/* Botón de la portada: rectángulo claro de esquinas suaves y la flecha en su propia pastilla. */
+.hero .btn.solid{gap:16px;min-height:50px;margin-top:clamp(26px,3.6vh,36px);padding:0 7px 0 20px;border:0;border-radius:8px;font-size:15px;font-weight:600;letter-spacing:-.005em;text-transform:none}
+.hero .btn.solid .ic{display:grid;place-items:center;width:36px;height:36px;border-radius:6px;background:#DDD9D1;color:#0E0E0E;font-size:15px;transition:transform .35s cubic-bezier(.2,.7,.2,1),background-color .3s ease}
+@media(hover:hover){.hero .btn.solid:hover .ic{transform:translateY(2px);background:#E9E6E0}}
+.btn.solid:hover,.btn.solid:focus-visible{background:#fff;border-color:#fff}
+.reel-ix{display:grid;gap:2px;margin:0;padding:0;list-style:none}
+.reel-ix a{display:grid;grid-template-columns:auto 40px;align-items:center;justify-content:end;gap:12px;height:36px;color:rgba(240,237,230,.74);text-decoration:none}
+.reel-ix .nm{opacity:0;transform:translateX(8px);transition:opacity .35s ease,transform .35s ease;white-space:nowrap;color:var(--ink)}
+.reel-ix .ln{display:block;height:1px;background:rgba(240,237,230,.5);transform:scaleX(.3);transform-origin:100% 50%;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.reel-ix .n{text-align:right;transform-origin:100% 50%;transition:transform .35s ease,color .35s ease}
+.reel-ix .on .nm{opacity:1;transform:none}.reel-ix .on .ln{transform:scaleX(1);background:var(--ink)}
+.reel-ix a:hover .ln,.reel-ix a:focus-visible .ln{transform:scaleX(.6)}
+.reel-ix a:hover .nm,.reel-ix a:focus-visible .nm{opacity:1;transform:none}
+.hero-foot{position:relative;padding:0 var(--pad) clamp(18px,2.6vh,30px);transform:translateZ(0)}
+.hero-bar{display:flex;align-items:center;gap:12px;height:32px}
+.hero-prog{flex:1;height:1px;overflow:hidden;background:rgba(240,237,230,.18)}
+/* Pausa de todo el movimiento de la web (WCAG 2.2.2). Se recuerda durante la visita. */
+.pp{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;margin-right:-9px;padding:0;background:none;border:0;color:rgba(240,237,230,.72);cursor:pointer;transition:color .3s}
+.pp:hover{color:var(--ink)}
+.pp svg{display:block}
+.pp .on{display:none}.pp[aria-pressed=true] .on{display:block}.pp[aria-pressed=true] .off{display:none}
+.hero-prog i{display:block;width:100%;height:100%;background:var(--red2);transform:scaleX(0);transform-origin:0 50%;will-change:transform}
+.now{display:none}
+@media(max-width:1023px){.reel-ix{display:none}.hero-in{grid-template-columns:1fr}}
+/* Móvil y tableta vertical: la frase se parte sola, con el mismo reparto de tonos. */
+@media(max-width:700px),(max-width:1023px) and (orientation:portrait){.hl{font-size:min(11.4vw,8vh,84px);line-height:1.02}}
+@media(max-height:540px) and (orientation:landscape){.hero{height:auto;min-height:100svh;max-height:none}.hero-in{padding-top:80px;padding-bottom:14px}.kick{margin-top:8px;font-size:15px}.hl{font-size:min(5vw,12vh)}.hero-sub{margin-top:10px;font-size:15px}.btn.solid{margin-top:12px;min-height:42px}.reel-ix{display:none}.disc-h{display:none}.disc a{padding:10px 14px;row-gap:2px}.disc b{font-size:22px}.disc .go{width:34px;height:34px}.disc .d{display:none}}
+@media(max-width:700px){
+  .hero{min-height:620px}
+  .hero .veil{background:linear-gradient(to bottom,rgba(8,8,8,.45) 0%,rgba(8,8,8,.06) 16%,rgba(8,8,8,.08) 30%,rgba(10,10,10,.5) 48%,rgba(12,12,12,.84) 68%,rgba(14,14,14,.97) 100%)}
+  .hero-in{padding-top:88px;padding-bottom:16px}
+  .hero-copy::before{inset:-70px calc(-1 * var(--pad)) -12px;background:linear-gradient(to bottom,rgba(6,6,6,0),rgba(6,6,6,.5) 70px,rgba(6,6,6,.42) 60%,rgba(6,6,6,.2))}
+  .hero-foot{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px}
+  .hero-bar{display:contents}
+  .hero-prog{grid-column:1/-1;grid-row:1}
+  .now{grid-column:1;grid-row:2}
+  .pp{grid-column:2;grid-row:2;width:40px;height:40px;margin-right:-12px}
+  .hero-sub{font-size:16px}
+  .btn.solid{min-height:46px}
+  .now{display:flex;justify-content:space-between;align-items:center;gap:12px;height:40px;color:rgba(240,237,230,.82);text-decoration:none;font-size:14px;letter-spacing:0;text-transform:none}
+  .now .t{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;transition:opacity .25s ease}
+  .now.is-swapping .t{opacity:0}
+  .hero{height:auto;min-height:100svh;max-height:none}
+}
+@keyframes drift{to{transform:scale(1)}}
+
+#proyectos{padding-top:clamp(56px,6vw,96px)}
+
+/* Diseño y dirección de arte: otra forma de mirar. La pieza en su proporción, sin texto encima; título y tipo, debajo. */
+.wk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,4.6vw,72px) clamp(14px,1.8vw,28px);padding-block:clamp(10px,1.2vw,18px) clamp(56px,6vw,96px)}
+.gi{display:flex;flex-direction:column;gap:16px;min-width:0;color:var(--ink);text-decoration:none}
+.gi.wide{grid-column:1/-1}
+.gi-m{position:relative;display:block;overflow:hidden;aspect-ratio:4/5;border-radius:4px;background:#161616}
+.gi.wide .gi-m{aspect-ratio:2/1}
+.gi-m img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){.gi:hover .gi-m img{transform:scale(1.03)}}
+.gi:focus-visible{outline:2px solid var(--red2);outline-offset:8px;border-radius:4px}
+.gi:focus-visible .gi-m img{transform:scale(1.03)}
+.gi-t{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.gi-t>span{display:flex;flex-direction:column;gap:8px;min-width:0}
+.gi-n{margin:0;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(28px,2.5vw,38px);line-height:1.05;letter-spacing:-.005em;text-wrap:balance}
+.gi.wide .gi-n{font-size:clamp(32px,3.2vw,48px)}
+.gi .lab{color:rgba(240,237,230,.72)}
+.gi .go{flex:0 0 auto;margin-top:6px;color:rgba(240,237,230,.5);transition:transform .4s ease,color .4s ease}
+@media(hover:hover){.gi:hover .go{transform:translateX(4px);color:var(--ink)}}
+@media(max-width:700px){.wk{grid-template-columns:1fr;gap:44px}.gi.wide .gi-m{aspect-ratio:4/3}}
+
+/* trabajo */
+.work-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-bottom:18px}
+.panel{position:relative;display:block;background-clip:padding-box;height:clamp(420px,44vw,680px);overflow:hidden;color:var(--ink);text-decoration:none;border-top:1px solid rgba(240,237,230,.08)}
+.panel:last-child{border-bottom:1px solid rgba(240,237,230,.08)}
+.panel .media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.panel:focus-visible{outline-offset:-4px}
+.panel:focus-visible .media{transform:scale(1.045)}
+@media(hover:hover){.panel:hover .media{transform:scale(1.045)}}
+.light{position:absolute;inset:-25%;background:radial-gradient(38% 46% at 32% 42%,rgba(240,237,230,.075),transparent 70%),radial-gradient(30% 40% at 72% 62%,rgba(200,48,31,.07),transparent 70%);animation:sweep 16s ease-in-out infinite alternate}
+@keyframes sweep{to{transform:translate(9%,-7%)}}
+/* La imagen, a plena luz: la sombra se queda debajo del título. */
+.panel .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(14,14,14,.86) 0%,rgba(14,14,14,.58) 15%,rgba(14,14,14,.16) 34%,rgba(14,14,14,0) 50%)}
+/* El caso principal, más grande. */
+.panel.feat{height:clamp(500px,58vw,900px)}
+@media(max-width:760px){.panel.feat{height:min(80svh,620px)}
+  /* En móvil el título ocupa más alto: la sombra sube con él. */
+  .panel .shade{background:linear-gradient(to top,rgba(14,14,14,.92) 0%,rgba(14,14,14,.8) 26%,rgba(14,14,14,.42) 48%,rgba(14,14,14,0) 68%)}}
+.ghost{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;color:rgba(240,237,230,.06);transition:color .8s ease;pointer-events:none}
+@media(hover:hover){.panel:hover .ghost{color:rgba(240,237,230,.13)}}
+.ghost.sans{font-weight:800;font-stretch:62%;text-transform:uppercase;font-size:15.5vw;line-height:.8}
+.ghost.ser{font-family:var(--serif);font-style:italic;font-size:14vw;line-height:.9}
+.meta{position:absolute;left:clamp(16px,2.2vw,32px);right:clamp(16px,2.2vw,32px);bottom:clamp(20px,2.4vw,36px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 24px}
+.meta .t{display:flex;flex-direction:column;gap:8px}
+.meta .ttl{margin:0;font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(40px,4.8vw,72px);line-height:1;letter-spacing:-.01em;text-shadow:0 2px 24px rgba(0,0,0,.35);text-wrap:balance}
+.panel.feat .meta .ttl{font-size:clamp(44px,5.6vw,88px)}
+.meta .line{color:rgba(240,237,230,.86);text-shadow:0 1px 12px rgba(0,0,0,.4)}
+.meta .lab{color:rgba(240,237,230,.74)}
+.meta .roles{color:var(--ink)}
+.meta .cpt{max-width:46ch;font-size:16px;line-height:1.45;color:rgba(240,237,230,.82)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid rgba(240,237,230,.55);background:transparent;color:var(--ink);text-decoration:none;font:inherit;font-size:12px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:background-color .3s ease,border-color .3s ease}
+.btn:hover,a.panel:hover .btn{background:rgba(240,237,230,.12);border-color:rgba(240,237,230,.8)}
+.btn.quiet{border-color:rgba(240,237,230,.28);color:rgba(240,237,230,.74)}
+.btn.off{cursor:default}
+
+/* sobre mí */
+.about{padding-block:clamp(110px,12vw,190px) clamp(72px,8vw,120px)}
+.about-g{max-width:940px;display:flex;flex-wrap:wrap;gap:40px clamp(40px,6vw,96px);align-items:flex-start}
+.about-t{flex:1 1 340px;max-width:470px;display:flex;flex-direction:column;gap:22px}
+.about-t p{margin:0;font-size:clamp(22px,1.9vw,26px);line-height:1.4}
+.link{align-self:flex-start;padding:12px 0;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red2)}
+/* Retrato: recorte en blanco y negro que sale de la oscuridad, con una luz detrás y el apellido en línea, por detrás de la cabeza. */
+.about{overflow-x:clip}
+.about-g{max-width:1080px;align-items:center}
+.retrato{flex:0 1 clamp(320px,36vw,500px);margin:0;position:relative;aspect-ratio:1200/1204;container-type:inline-size;isolation:isolate;--px:0;--py:0;--sy:0}
+.rt-glow{position:absolute;inset:-16%;z-index:-2;background:url(img/retrato-luz.webp) center/100% 100% no-repeat;transform:translate3d(calc(var(--px) * 16px),calc(var(--py) * 12px),0);pointer-events:none}
+.rt-name{position:absolute;top:5%;left:-7%;z-index:-1;font-family:var(--serif);font-style:italic;font-weight:400;font-size:38cqw;line-height:.8;letter-spacing:-.02em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(240,237,230,.26);transform:translate3d(calc(var(--px) * -12px),calc(var(--sy) * 1px + var(--py) * -8px),0);pointer-events:none;user-select:none}
+@supports not (font-size:1cqw){.rt-name{font-size:clamp(140px,19vw,220px)}}
+.rt-s{position:relative;display:block;width:100%;height:auto}
+/* Al entrar en pantalla «se enciende la luz»: primero él, luego el apellido. */
+.js .about-g .rt-s{filter:brightness(.18) contrast(1.1);transition:filter 1.8s cubic-bezier(.3,.6,.2,1) .15s}
+.js .about-g .rt-glow,.js .about-g .rt-name{opacity:0;transition:opacity 1.6s ease .7s}
+.js .about-g.in .rt-s{filter:none}
+.js .about-g.in .rt-glow,.js .about-g.in .rt-name{opacity:1}
+@media(max-width:760px){.retrato{flex-basis:100%}.rt-name{left:-3%;-webkit-text-stroke-width:.8px}}
+.ficha div.wide{grid-column:1/-1}
+.ficha div.wide dd{font-weight:500;max-width:68ch;color:rgba(240,237,230,.86)}
+/* Visor de imágenes de los casos. */
+img[data-z]{cursor:zoom-in}
+/* Pista de que la imagen se amplía: aparece al pasar o al enfocar; en táctil, siempre a media luz. */
+figure.zm{position:relative}
+figure.zm::after{content:"";position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;background:rgba(14,14,14,.58) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M9.5 2.5h4v4M13.5 2.5l-4.5 4.5M6.5 13.5h-4v-4M2.5 13.5l4.5-4.5' fill='none' stroke='%23F0EDE6' stroke-width='1.4'/%3E%3C/svg%3E") center/14px no-repeat;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transform:scale(.9);transition:opacity .25s ease,transform .25s ease;pointer-events:none}
+@media(hover:hover){figure.zm:hover::after,figure.zm:focus-within::after{opacity:1;transform:none}}
+@media(hover:none){figure.zm::after{opacity:.8;transform:none;width:28px;height:28px;top:8px;right:8px;background-size:12px}}
+img[data-z]:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+html.lb-on{overflow:hidden}
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0b0b0b;color:var(--ink);overscroll-behavior:contain}
+.lb::backdrop{background:rgba(11,11,11,.6)}
+.lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;animation:lbIn .28s ease}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+.lb-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px clamp(12px,2.4vw,30px)}
+.lb-c{color:rgba(240,237,230,.7)}
+.lb figure{margin:0;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:0 8px}
+@media(min-width:900px){.lb figure{padding:0 clamp(80px,6vw,104px)}}
+.lb figure img{display:block;max-width:100%;max-height:calc(100vh - 150px);max-height:calc(100dvh - 150px);width:auto;height:auto;border-radius:4px;transition:opacity .22s ease;touch-action:pinch-zoom}
+.lb figure img.swap{opacity:0}
+.lb figcaption{max-width:72ch;text-align:center;font-size:14px;line-height:1.5;color:rgba(240,237,230,.72)}
+.lb figcaption:empty{display:none}
+.lb-nav{display:flex;justify-content:center;gap:12px;padding:10px 0 calc(16px + env(safe-area-inset-bottom,0px))}
+.lb-b{display:grid;place-items:center;width:46px;height:46px;padding:0;border:1px solid rgba(240,237,230,.34);border-radius:50%;background:rgba(14,14,14,.6);color:var(--ink);cursor:pointer;transition:background-color .25s ease,border-color .25s ease}
+.lb-b:hover{background:var(--red);border-color:var(--red)}
+.lb-b:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.lb.solo .lb-nav{visibility:hidden}
+@media(min-width:900px){.lb-nav{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);justify-content:space-between;padding:0 clamp(14px,2vw,30px);pointer-events:none}.lb-nav .lb-b{pointer-events:auto}}
+@media(prefers-reduced-motion:reduce){.lb[open]{animation:none}.lb figure img{transition:none}}
+
+.cv{margin-top:clamp(64px,7vw,104px);max-width:940px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px clamp(40px,6vw,96px)}
+.cv h3{margin:0 0 14px;font-weight:400}
+.row{display:flex;flex-wrap:wrap;gap:2px 16px;padding:14px 0;border-top:1px solid var(--line)}
+.row .y{flex:0 0 96px;padding-top:3px;font-size:12px;letter-spacing:.1em;color:rgba(240,237,230,.72);white-space:nowrap}
+.row .r{flex:1 1 200px;font-size:15px;line-height:1.45}
+.row .o{color:rgba(240,237,230,.7)}
+
+/* oficios */
+.ig{padding-block:clamp(72px,8vw,120px);border-top:1px solid rgba(240,237,230,.08)}
+.ig .in{max-width:none}
+.ig-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 32px;margin-bottom:clamp(24px,3vw,40px)}
+.ig-h h2{margin:14px 0 0;font-size:clamp(36px,3.8vw,54px);line-height:1.05;letter-spacing:-.01em}
+.ig-h p{margin:12px 0 0;max-width:46ch;color:rgba(240,237,230,.78)}
+/* Cuatro fotos, más grandes y en blanco y negro, como el retrato: una sola mirada. El color vuelve al pasar. */
+.ig-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,14px)}
+.ig-g a{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:#161616}
+.ig-g img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06);transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s ease}
+.ig-g a:focus-visible img{transform:scale(1.04);filter:none}
+@media(hover:hover){.ig-g a:hover img{transform:scale(1.04);filter:none}}
+@media(max-width:900px){.ig-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.trade{display:flex;flex-direction:column;gap:8px;padding:28px 0;border-top:1px solid var(--line)}
+.trade h3{margin:0;font-size:clamp(32px,3.2vw,44px);line-height:1.05;letter-spacing:-.01em}
+.trade p{margin:4px 0 0;max-width:56ch;color:rgba(240,237,230,.72)}
+.trade .link{padding:10px 0}
+.about-t .ia{font-size:15px;line-height:1.5;margin-top:6px}
+.ia{display:flex;flex-wrap:wrap;gap:6px 24px;margin:0;padding:22px 0 0;border-top:1px solid var(--line);font-size:15px;line-height:1.5;color:rgba(240,237,230,.76)}
+.ia .lab{flex:0 0 auto;min-width:120px;padding-top:3px}
+.ia span:last-child{flex:1 1 300px;max-width:56ch}
+
+/* contacto */
+.contact{padding-block:clamp(110px,13vw,200px);border-top:1px solid rgba(240,237,230,.08)}
+.contact .in{max-width:780px}
+.contact .big{margin:0;font-weight:400;font-size:clamp(36px,4.6vw,66px);line-height:1.06;letter-spacing:-.01em;text-wrap:balance}
+.mail button{display:inline;padding:10px 0;margin:-10px 0;background:none;border:0;color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:rgba(240,237,230,.3);text-underline-offset:4px}
+.mail button:hover{color:var(--ink);text-decoration-color:var(--ink)}
+.mail [role=status]{color:var(--red2)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(32px,3.6vw,52px)}
+.mail{margin:22px 0 0;font-size:13px;letter-spacing:.06em;color:rgba(240,237,230,.78);overflow-wrap:anywhere}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:20px;border-top:1px solid rgba(240,237,230,.08)}
+
+/* casos */
+.case-h .lab a{display:inline-block;padding:14px 0;margin:-14px 0}
+.via{margin:14px 0 0;text-align:right}.via a{display:inline-block;padding:12px 0;margin:-12px 0;text-decoration:none;color:rgba(240,237,230,.7)}.via a:hover{color:var(--ink)}
+.case-h{position:relative;overflow:hidden;padding:calc(64px + clamp(40px,5vw,80px)) var(--pad) clamp(40px,5vw,72px);border-left:2px solid var(--red);border-bottom:1px solid rgba(240,237,230,.08)}
+.case-h .bg{position:absolute;right:-.04em;top:56%;transform:translateY(-50%);font-family:var(--serif);font-style:italic;font-size:22vw;line-height:.8;white-space:nowrap;color:rgba(240,237,230,.045);pointer-events:none}
+.case-h h1{position:relative;margin:18px 0 0;font-size:clamp(52px,8vw,124px);line-height:.95;letter-spacing:-.02em;text-wrap:balance}
+.case-h .sum{position:relative;margin:22px 0 0;max-width:46ch;font-family:var(--serif);font-size:clamp(20px,2vw,26px);line-height:1.35;color:var(--soft)}
+.tags{position:relative;display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tag{display:inline-flex;align-items:center;min-height:30px;padding:0 14px;border:1px solid rgba(240,237,230,.25);border-radius:999px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(240,237,230,.8)}
+.tag.on{border-color:var(--red2);color:var(--red2)}
+.tag.draft{border-style:dashed;color:rgba(240,237,230,.6)}
+.box{max-width:1040px;margin:0 auto}
+.player{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:6px;background:#141414}
+.player .ghost{font-family:var(--serif);font-style:italic;font-size:clamp(48px,9vw,132px);line-height:.85}
+.player .ghost.sans{font-family:var(--sans);font-style:normal}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:54px;display:flex;align-items:center;justify-content:center;border:0;border-radius:10px;background:rgba(14,14,14,.74);color:var(--ink);cursor:pointer;transition:background-color .3s,transform .3s}
+.play:hover{background:var(--red);transform:translate(-50%,-50%) scale(1.05)}
+.note{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:32px;background:rgba(10,10,10,.95);text-align:center}
+.note p{margin:0;max-width:46ch;font-family:var(--serif);font-size:clamp(20px,2vw,26px);line-height:1.35}
+.note small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(240,237,230,.6)}
+.ficha{border-top:1px solid rgba(240,237,230,.08);border-bottom:1px solid rgba(240,237,230,.08);border-left:2px solid var(--red);padding:26px var(--pad)}
+.ficha dl{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:18px 0}
+.ficha div{display:flex;flex-direction:column;gap:6px;padding:0 18px;border-left:1px solid var(--line)}
+.ficha dd{margin:0;font-size:15px;font-weight:600;line-height:1.4}
+.ficha dd.p{font-weight:400;font-style:italic;color:rgba(240,237,230,.7)}
+.sec{padding:clamp(64px,7vw,112px) var(--pad);border-top:1px solid rgba(240,237,230,.08)}
+.sec h2{margin:12px 0 clamp(28px,3.4vw,48px);font-size:clamp(36px,3.8vw,54px);line-height:1.05;letter-spacing:-.01em}
+.two{display:flex;flex-wrap:wrap;gap:40px clamp(40px,5vw,80px)}
+.two>*{flex:1 1 380px}
+.quote{margin:16px 0 0;font-size:clamp(30px,3.4vw,48px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+.story{display:flex;flex-direction:column;gap:22px;color:rgba(240,237,230,.84);line-height:1.7;font-size:17px}
+.story p{margin:0}
+.story b{color:var(--ink)}
+.story i{display:block;width:28px;height:1px;background:var(--red)}
+.story .pend{font-family:var(--serif);font-style:italic;font-size:18px;color:rgba(240,237,230,.5)}
+.novid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:rgba(8,8,8,.62);text-align:center}
+.novid p{margin:0;font-size:17px}
+/* Rejilla de casos pequeños en la portada. */
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(240,237,230,.08);border-top:1px solid rgba(240,237,230,.08);border-bottom:1px solid rgba(240,237,230,.08)}
+.panel.mini:last-child{border-bottom:0}
+.panel.mini{height:auto;aspect-ratio:4/5;border-top:0}
+.panel.mini.deep .shade,.panel.next.deep .shade{background:linear-gradient(to top,rgba(14,14,14,.97) 0%,rgba(14,14,14,.88) 34%,rgba(14,14,14,.25) 62%,rgba(14,14,14,.05) 100%)}
+@media(max-width:760px){.panel.next.deep .shade{background:linear-gradient(to top,rgba(14,14,14,.96) 0%,rgba(14,14,14,.9) 55%,rgba(14,14,14,.5) 80%,rgba(14,14,14,.2) 100%)}}
+.panel.mini .meta{flex-wrap:nowrap;align-items:flex-end}
+.panel.mini .meta .ttl{font-size:clamp(28px,2.5vw,40px);text-wrap:balance}
+.panel .go,.panel.mini .go{flex:0 0 auto;display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(240,237,230,.4);border-radius:50%;font-size:17px;transition:background-color .3s ease,border-color .3s ease}
+.panel:focus-visible .go,.panel.mini:focus-visible .go{background:var(--red);border-color:var(--red)}
+@media(hover:hover){.panel:hover .go,.panel.mini:hover .go{background:var(--red);border-color:var(--red)}}
+@media(max-width:760px){.minis{grid-template-columns:1fr}.panel.mini{aspect-ratio:1/1.1}}
+.dhero{margin:0 auto;max-width:1240px}
+.dhero img{display:block;width:100%;height:auto;border-radius:6px}
+.dhero.v{max-width:min(100%,calc(80vh * var(--a)))}
+.story .disclaim{font-size:14px;line-height:1.6;color:rgba(240,237,230,.68)}
+/* Cierre del caso: una línea discreta (trabajo en equipo o aclaración), en lugar de «Qué hice yo». */
+.sec.end{padding-block:clamp(26px,3vw,40px)}
+.endnote{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:0;font-size:15px;line-height:1.55;color:rgba(240,237,230,.78)}
+.endnote .lab{color:var(--red2)}
+.grid4{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+/* Cuatro piezas: 4 en escritorio, 2 + 2 en tableta y una columna en móvil; nunca 3 + 1. */
+@media(max-width:1099px){.grid4,.prin{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:600px){.grid4{grid-template-columns:1fr!important}}
+@media(max-width:420px){.prin{grid-template-columns:1fr!important}}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:36px 40px}
+.dec{display:flex;flex-direction:column;gap:12px;padding-top:20px;border-top:1px solid rgba(240,237,230,.14)}
+.dec .n{font-family:var(--serif);font-style:italic;font-size:56px;line-height:.9;color:rgba(240,237,230,.32)}
+.dec h3{margin:0;font-size:28px;line-height:1.1}
+.dec p{margin:0;color:rgba(240,237,230,.82)}
+.dec .ph{color:var(--red2)}
+.dec .pend{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.4;color:rgba(240,237,230,.5)}
+.lede{margin:-6px 0 34px;max-width:46ch;color:rgba(240,237,230,.78)}
+.tiles3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px}
+.tile{position:relative;border-radius:6px;overflow:hidden;display:flex;align-items:flex-end;padding:16px}
+.next{height:clamp(300px,28vw,420px)}
+.grp{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin:0;padding-block:34px 14px;font-weight:inherit}.grp span:first-child{color:var(--red2)}
+.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(45%,300px),1fr));gap:8px}
+.frames figure{margin:0;aspect-ratio:2/1;overflow:hidden;border-radius:6px;background:#161616}
+.frames img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){.frames figure:hover img{transform:scale(1.04)}}
+.player>img,.player>video,.player>iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.player>video{object-fit:contain;background:#000}
+.ficha dd .min{font-weight:400;color:rgba(240,237,230,.7)}
+
+.kv{margin:0 auto}.kv img{display:block;width:100%;height:auto;border-radius:6px}
+.kv figcaption,.gal figcaption{margin-top:10px;font-size:14px;line-height:1.5;color:rgba(240,237,230,.74);max-width:62ch}
+.gal{display:flex;flex-direction:column;gap:clamp(22px,2.6vw,40px)}
+.gal .r{display:flex;gap:8px;align-items:flex-start}
+.gal figure{margin:0;flex:var(--a) 1 0;min-width:0}
+.gal img,.da img{display:block;width:100%;height:auto;border-radius:6px}
+.idg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:8px 40px;align-items:center}
+.logo-tile{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:clamp(24px,5vw,64px);border-radius:6px;background:#fff}
+.logo-tile img{width:86%;height:auto}
+.idt p{margin:0 0 16px;color:rgba(240,237,230,.84);line-height:1.7}
+.var{margin-top:8px;padding:clamp(12px,2vw,24px);border-radius:6px;background:#fff}.var img{display:block;width:100%;height:auto}
+.pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;margin-top:8px}
+.pal div{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;min-height:150px;padding:16px;border-radius:6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.pal b{font-weight:600}
+.idnote{margin:14px 0 0;max-width:62ch;font-size:14px;line-height:1.5;color:rgba(240,237,230,.74)}
+.type{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px;margin-top:clamp(28px,3vw,44px)}
+.type>div{min-width:0;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:260px;padding:24px;border-radius:6px;background:#161616}
+.bebas{font-family:'Bebas Neue','Archivo',sans-serif;font-stretch:62%;font-weight:400;font-synthesis:none;font-size:clamp(56px,7.4vw,120px);line-height:.86;text-transform:uppercase;color:#F0EDE8}
+.manrope{font-family:'Manrope','Archivo',sans-serif;font-weight:500;font-size:clamp(26px,2.5vw,34px);line-height:1.2;color:#F0EDE8}
+.prin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px;margin-top:clamp(40px,5vw,64px)}
+.prin>div{padding-top:16px;border-top:1px solid rgba(240,237,230,.14)}
+.prin b{display:block;margin-bottom:8px;font-family:var(--serif);font-weight:400;font-size:26px}
+.prin p{margin:0;color:rgba(240,237,230,.82)}
+@media(max-width:720px){.gal .r{flex-direction:column}.gal figure{flex:none;width:100%}}
+/* Etiquetas que hacen de encabezado: misma apariencia que .lab. */
+h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;line-height:1.6}
+.cv h3.lab{margin-bottom:14px}
+.work-h h2{margin:0;font:inherit;letter-spacing:inherit}
+.case-h h1:focus{outline:none}
+/* aparición */
+[data-r]{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+[data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}[data-r]{opacity:1;transform:none}.js .hero-copy .an{opacity:1;transform:none;filter:none}}
+@media(max-width:600px){.row .y{flex-basis:100%}.brand{font-size:15px}.cta{padding:0 12px}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio">Mohammed Benaini</a>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#proyectos">Proyectos</a>
+    <a href="#sobre">Sobre mí</a>
+  </nav>
+  <a class="cta" href="#contacto">Hablemos</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+</header>
+
+<main id="v-inicio">
+  <section class="hero" id="inicio" aria-labelledby="hero-t">
+    <video id="herovid" muted loop playsinline autoplay preload="auto" aria-hidden="true" disablepictureinpicture></video>
+    <script>/* En móvil vertical, el recopilatorio reencuadrado a 9:16: mismo montaje, mitad de peso. */
+    (function(){var v=document.getElementById('herovid'),mq=function(q){return window.matchMedia&&matchMedia(q).matches},m=mq('(max-aspect-ratio: 5/8)'),off=null;
+    try{off=sessionStorage.getItem('mb-motion')}catch(e){}
+    if(off?off==='off':mq('(prefers-reduced-motion: reduce)')){v.autoplay=false;v.preload='none'}
+    v.poster=m?'media/hero-reel-v-hd.jpg':'media/hero-reel-hd.jpg';v.src=m?'media/hero-reel-v-hd4.mp4':'media/hero-reel-hd4.mp4';})();</script>
+    <div class="veil" aria-hidden="true"></div>
+    <div class="hero-in">
+      <div class="hero-copy">
+        <h1 id="hero-t" class="hl"><span class="a an" style="--d:0">Tu idea merece más</span> <span class="b an" style="--d:140">que solo existir.</span></h1>
+        <p class="kick an" style="--d:300">Hola, soy <b>Mohammed Benaini</b>.<br>Dirijo spots y diseño marcas.</p>
+        <a class="btn solid an" style="--d:440" href="#proyectos">Ver proyectos <span class="ic" aria-hidden="true">↓</span></a>
+      </div>
+      <ol class="reel-ix lab" id="reelix" aria-label="Proyectos que se ven en la portada"></ol>
+    </div>
+    <div class="hero-foot">
+      <div class="hero-bar">
+        <div class="hero-prog" aria-hidden="true"><i id="heroprog"></i></div>
+        <button class="pp" id="pp" type="button" aria-pressed="false" aria-label="Pausar el movimiento" title="Pausar el movimiento"><svg class="off" width="10" height="12" viewBox="0 0 10 12" aria-hidden="true"><path d="M1 0h2.6v12H1zM6.4 0H9v12H6.4z" fill="currentColor"/></svg><svg class="on" width="10" height="12" viewBox="0 0 10 12" aria-hidden="true"><path d="M1 0l9 6-9 6z" fill="currentColor"/></svg></button>
+      </div>
+      <a class="now lab" id="heronow" href="#navidad-2025"><span class="t" id="heronow-t">Navidad 2025</span><span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <!-- Qué hago: fuera de la portada, en su propio espacio. En escritorio, las tres listas a la vista; en móvil, plegadas. -->
+  <section class="caps wrap" aria-labelledby="caps-t">
+    <h2 class="lab" id="caps-t">Qué hago</h2>
+    <div class="caps-g">
+      <details class="cap" open>
+        <summary><b>Audiovisual</b><span class="pl" aria-hidden="true"></span></summary>
+        <ul><li>Spots y vídeos de marca</li><li>Vídeos de empresa y de captación de talento</li><li>Contenido para redes</li><li>Eventos y podcast en vídeo</li><li>Guion, rodaje y montaje</li></ul>
+        <a class="cap-go" href="#grp-av">Ver los spots <span aria-hidden="true">→</span></a>
+      </details>
+      <details class="cap" open>
+        <summary><b>Diseño gráfico</b><span class="pl" aria-hidden="true"></span></summary>
+        <ul><li>Logotipo e identidad visual</li><li>Carteles y campañas gráficas</li><li>Ilustración y lettering</li><li>Piezas para redes</li><li>Aplicaciones: exterior, packaging y editorial</li></ul>
+        <a class="cap-go" href="#grp-dg">Ver el diseño <span aria-hidden="true">→</span></a>
+      </details>
+      <details class="cap" open>
+        <summary><b>Dirección de arte</b><span class="pl" aria-hidden="true"></span></summary>
+        <ul><li>Concepto y línea visual de campaña</li><li>Moodboard y referencias</li><li>Tratamiento fotográfico</li><li>Una misma estética en todas las piezas</li></ul>
+        <a class="cap-go" href="#dar-safia">Ver Dar Safia <span aria-hidden="true">→</span></a>
+      </details>
+    </div>
+  </section>
+
+  <section id="proyectos" aria-label="Proyectos seleccionados">
+    <div id="panels"></div>
+  </section>
+
+  <section id="sobre" class="about wrap">
+    <div class="about-g col" data-r>
+      <div class="about-t">
+        <h2 class="lab">Sobre mí</h2>
+        <p class="serif">Empecé como diseñador gráfico hace diez años. Por el camino sumé la cámara y la fotografía, y llegué a dirigir la comunicación de una empresa.</p>
+        <p class="serif">Me interesan las historias de personas: lo que hay detrás de un oficio, de una marca o de un gesto pequeño.</p>
+        <p class="ia"><span class="lab">Herramientas</span><span>Uso la IA generativa como una herramienta más del taller.</span></p>
+      </div>
+      <figure class="retrato" id="retrato">
+        <span class="rt-glow" aria-hidden="true"></span>
+        <span class="rt-name" aria-hidden="true">Benaini</span>
+        <img class="rt-s" src="img/retrato.webp" alt="Retrato de Mohammed Benaini en blanco y negro, mirando hacia un lado" width="1200" height="1204" loading="lazy">
+      </figure>
+    </div>
+    <div id="trayectoria" class="cv col" data-r>
+      <div>
+        <h3 class="lab">Trayectoria</h3>
+        <div class="row"><span class="y">2024 — hoy</span><span class="r">Técnico audiovisual y diseñador gráfico <span class="o">· Grupo Caliche</span></span></div>
+        <div class="row"><span class="y">2022 — 2023</span><span class="r">Director de comunicación <span class="o">· Biyectiva</span></span></div>
+        <div class="row"><span class="y">2020 — 2022</span><span class="r">Community manager <span class="o">· Universidad Politécnica de Cartagena</span></span></div>
+        <div class="row"><span class="y">2018 — 2021</span><span class="r">Diseño, vídeo y fotografía <span class="o">· Freelance</span></span></div>
+        <div class="row"><span class="y">2017 — 2018</span><span class="r">Diseñador junior <span class="o">· Estudio Logoh</span></span></div>
+      </div>
+      <div>
+        <h3 class="lab">Formación</h3>
+        <div class="row"><span class="y">2025 — 2026</span><span class="r">Máster en Dirección de Arte <span class="o">· LABASAD</span></span></div>
+        <div class="row"><span class="y">2019 — 2021</span><span class="r">Máster en Diseño Gráfico y Entornos Digitales <span class="o">· LABASAD</span></span></div>
+        <div class="row"><span class="y">2016 — 2018</span><span class="r">FP en Marketing y Publicidad <span class="o">· CIFP Carlos III</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fotografia" class="ig wrap" aria-labelledby="ig-t">
+    <div class="in" data-r>
+      <div class="ig-h">
+        <div>
+          <span class="lab">Fotografía</span>
+          <h2 class="serif" id="ig-t">Hay más en mi Instagram.</h2>
+        </div>
+        <a class="btn" href="https://www.instagram.com/m.benaini/" target="_blank" rel="noopener">Ver más fotos ↗</a>
+      </div>
+      <div class="ig-g"><a href="https://www.instagram.com/p/Ct92W_9sfpf/" target="_blank" rel="noopener"><img src="media/ig-teatro-duo.jpg" alt="Dos actores en escena, en blanco y negro" width="480" height="600" loading="lazy"><span class="sr">, en Instagram</span></a><a href="https://www.instagram.com/p/CqEBKzpMWGK/" target="_blank" rel="noopener"><img src="media/ig-estacion.jpg" alt="Un hombre sentado en una estación, en blanco y negro" width="480" height="600" loading="lazy"><span class="sr">, en Instagram</span></a><a href="https://www.instagram.com/p/DN0wwnjUDkk/" target="_blank" rel="noopener"><img src="media/ig-calle.jpg" alt="Una mujer pasa frente a un portón de madera" width="480" height="600" loading="lazy"><span class="sr">, en Instagram</span></a><a href="https://www.instagram.com/p/Cq05w_xspg-/" target="_blank" rel="noopener"><img src="media/ig-boxeo.jpg" alt="Dos boxeadores entrenando, en blanco y negro" width="480" height="600" loading="lazy"><span class="sr">, en Instagram</span></a></div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact wrap">
+    <div class="in col" data-r>
+      <h2 class="big serif it">Si tienes algo que contar, <span class="fade">empecemos por ahí.</span></h2>
+      <div class="btns">
+        <a class="btn" href="mailto:benaini.cm@gmail.com">Escríbeme</a>
+        <a class="btn quiet" href="https://www.instagram.com/m.benaini/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <p class="mail"><button type="button" id="copymail" data-mail="benaini.cm@gmail.com" title="Copiar el correo">benaini.cm@gmail.com</button> · Murcia · proyectos en toda España <span id="copied" role="status"></span></p>
+    </div>
+  </section>
+</main>
+
+<main id="v-spot" hidden></main>
+
+<footer class="foot wrap lab">
+  <span>© <span id="yr">2026</span> Mohammed Benaini</span>
+  <span><a class="fmail" href="mailto:benaini.cm@gmail.com">benaini.cm@gmail.com</a> · Murcia</span>
+</footer>
+
+<dialog id="lb" class="lb" aria-label="Visor de imágenes">
+  <div class="lb-bar"><span class="lab lb-c" aria-live="polite"></span><button class="lb-b lb-x" type="button" aria-label="Cerrar el visor"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button></div>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <div class="lb-nav"><button class="lb-b lb-p" type="button" aria-label="Imagen anterior"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3L5 9l6 6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button><button class="lb-b lb-n" type="button" aria-label="Imagen siguiente"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M7 3l6 6-6 6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button></div>
+</dialog>
+
+<script>
+{
+  /* Fuente única de datos. Para cambiar de plataforma: videoProvider 'vimeo' o 'youtube' + videoId; 'file' + videoSrc sirve el MP4 propio. */
+  const PENDING = null;
+  const work = [
+    { slug: 'paco-peyma', group: 'Audiovisual', kind: 'spot', teamwork: true, status: 'revision', title: 'Paco Peyma', client: 'One Telecom', piece: 'Spot de captación de talento', year: PENDING, duration: '0:50',
+      roles: ['Guion', 'Dirección', 'Montaje'], ghost: 'Paco Peyma', bg: '#121619',
+      /* En la portada, una sola tarjeta para la campaña: Paco Peyma lleva a Ana López. */
+      homeTitle: 'One Telecom — Paco Peyma y Ana López', line: 'Campaña · 2 spots · Guion · Dirección · Montaje',
+      poster: 'media/loop-paco-hd.jpg', loop: 'media/loop-paco-hd.mp4', loopSm: 'media/loop-paco-sm.mp4', still: 'media/poster-paco.jpg',
+      videoProvider: 'vimeo', videoSrc: '', videoId: '1248108262',
+      summary: 'Escribí, dirigí y monté este spot para la campaña de captación de talento de One Telecom. De la misma campaña es «Ana López».',
+      premise: 'Tu punto de partida no decide hasta dónde llegas.',
+      audience: 'Profesionales con ambición, experiencia o necesidad de dar un giro a su trayectoria.',
+      brief: 'One Telecom quería atraer perfiles comerciales y hacer creíble su propuesta laboral. En lugar de un vídeo de instalaciones y cifras, la campaña se apoya en personas reales de la empresa: dos spots, dos protagonistas y dos motivaciones distintas. Este es el de quien quiere crecer.',
+      reto: 'Hablar de formación y plan de carrera sin que sonara a folleto de recursos humanos. El espectador tenía que identificarse con Paco antes que con la oferta.',
+      decisiones: {
+        guion: ['Paco antes que la empresa.', 'Escribí el spot como la historia de alguien con pasado, obstáculos y ambición. La marca aparece en el horizonte de esa historia; no es quien la cuenta.'],
+        direccion: ['La oficina y lo íntimo.', 'Alterné a Paco en reuniones y con su equipo con momentos solo suyos: la pista de atletismo, el paseo junto al mar. Ese contraste lo humaniza.'],
+        montaje: ['Del esfuerzo a la calma.', 'La pieza abre con Paco corriendo y cierra con él frente al mar. Entre medias, tres rótulos ordenan lo que ofrece la empresa: formación continua, plan de carrera y ser dueño de tu tiempo.'] },
+      publicacion: 'Lo publicó One Telecom dentro de su campaña de captación de talento.',
+      frames: [['media/f-paco-1.jpg', 'Paco corre por una pista de atletismo, en plano aéreo'], ['media/f-paco-2.jpg', 'Cuaderno y portátil sobre la mesa de trabajo'], ['media/f-paco-3.jpg', 'Paco presenta resultados a su equipo'],
+        ['media/f-paco-4.jpg', 'Paco ríe con dos compañeros en la oficina'], ['media/f-paco-5.jpg', 'Paco mira por la ventana de la oficina'], ['media/f-paco-6.jpg', 'Paco frente al mar, al final del spot']],
+      team: 'Cámara: nombre por confirmar', sibling: 'ana-lopez' },
+    { slug: 'ana-lopez', home: false, group: 'Audiovisual', kind: 'spot', teamwork: true, status: 'revision', title: 'Ana López', client: 'One Telecom', piece: 'Spot de captación de talento', year: PENDING, duration: '1:24',
+      roles: ['Guion', 'Dirección'], ghost: 'Ana López', bg: '#16141A',
+      poster: 'media/loop-ana-hd.jpg', loop: 'media/loop-ana-hd.mp4', loopSm: 'media/loop-ana-sm.mp4', still: 'media/poster-ana.jpg',
+      videoProvider: 'vimeo', videoSrc: '', videoId: '1248935864',
+      summary: 'Escribí y dirigí este spot para la misma campaña de One Telecom que «Paco Peyma».',
+      premise: 'No tienes que elegir entre crecer en tu trabajo y vivir tu vida.',
+      audience: 'Personas que buscan autonomía profesional y tiempo para sus responsabilidades familiares, sus intereses y su bienestar.',
+      brief: 'Segunda pieza de la campaña de One Telecom para atraer perfiles comerciales. Si «Paco Peyma» habla de crecer, este spot habla de crecer sin renunciar a la vida personal.',
+      reto: 'Contar la conciliación de forma creíble. Decir «flexibilidad» es fácil; había que enseñarla en situaciones reconocibles sin convertir el spot en una lista de ventajas.',
+      decisiones: {
+        guion: ['Un día en la vida de Ana.', 'Estructuré el spot como una jornada, del amanecer al atardecer, contada con su voz en primera persona. Ana es profesional, madre y alguien con tiempo propio, y ninguna de esas facetas tapa a las demás.'],
+        direccion: ['Que los espacios lo cuenten.', 'Casa, oficina, CrossFit, la salida del colegio y un cierre en la Fuensanta. La puesta en escena busca planos cercanos y deja que el paso de un sitio a otro demuestre la flexibilidad sin nombrarla.'] },
+      publicacion: 'Lo publicó One Telecom dentro de su campaña de captación de talento.',
+      frames: [['media/f-ana-1.jpg', 'Ana atiende una llamada con un café en casa'], ['media/f-ana-2.jpg', 'Ana trabaja con el portátil en casa'], ['media/f-ana-3.jpg', 'Ana saluda a una persona en la oficina'],
+        ['media/f-ana-4.jpg', 'Ana habla por teléfono al aire libre'], ['media/f-ana-5.jpg', 'Ana entrena con mancuernas'], ['media/f-ana-6.jpg', 'Ana camina bajo un arco al atardecer']],
+      team: 'Cámara y montaje: nombres por confirmar', sibling: 'paco-peyma' },
+    { slug: 'navidad-2025', group: 'Audiovisual', kind: 'spot', status: 'revision', title: 'Navidad 2025', client: 'Grupo Caliche', piece: 'Spot de Navidad', year: '2025', duration: '0:24',
+      roles: ['Guion', 'Dirección', 'Grabación', 'Montaje'], ghost: 'Navidad', bg: '#1A1411', line: 'Spot · Guion · Dirección · Grabación · Montaje',
+      poster: 'media/loop-navidad-hd.jpg', loop: 'media/loop-navidad-hd.mp4', loopSm: 'media/loop-navidad-sm.mp4', still: 'media/poster-navidad.jpg',
+      videoProvider: 'vimeo', videoSrc: '', videoId: '1248108261',
+      summary: 'Escribí, dirigí, grabé y monté el spot de Navidad de 2025 de Grupo Caliche.',
+      premise: 'Para el mundo, un camionero. Para su hijo, un héroe.',
+      audience: 'Conductores, empleados y sus familias; en una segunda lectura, clientes y colaboradores.',
+      brief: 'Una felicitación de Navidad que fuera más allá del mensaje corporativo: reconocer el trabajo de los transportistas de Grupo Caliche y que conductores, empleados y familias se sintieran orgullosos de él.',
+      reto: 'El transporte se ve por sus resultados —entregas, rutas, plazos— y casi nunca por las personas que lo hacen posible. Todo, en 24 segundos.',
+      decisiones: {
+        guion: ['Que lo diga el niño.', 'La empresa no proclama que sus camioneros son héroes. Lo dice un niño cuando su abuela le pregunta qué desea por Navidad: «Sí, que mi papá siga siendo un héroe».'],
+        direccion: ['Del salón a la carretera.', 'La casa, en planos cercanos y luz cálida; el camión, en planos abiertos y aéreos. Ese cambio de escala lleva la historia del hogar al oficio y de vuelta a la mesa.'],
+        montaje: ['Lo que viaja llega a la mesa.', 'Las verduras que se cargan en el camión aparecen después en la cena de Navidad. Ese corte responde, sin decirlo, por qué el padre es un héroe.'] },
+      publicacion: 'Lo publicó Grupo Caliche como felicitación de la Navidad de 2025.',
+      /* Sin el niño en primer plano: manos, espaldas o adultos. */
+      frames: [['media/f-navidad-1.jpg', 'Un niño juega con un camión de juguete de Caliche'], ['media/f-navidad-2.jpg', 'La abuela pregunta al niño por su deseo de Navidad'], ['media/f-navidad-4.jpg', 'Camión de Grupo Caliche en carretera, en plano aéreo'],
+        ['media/f-navidad-cabina.jpg', 'El conductor al volante, desde dentro de la cabina'], ['media/f-navidad-5.jpg', 'Un agricultor entrega verduras al conductor'], ['media/f-navidad-6.jpg', 'Mesa de Navidad preparada para la cena']],
+      note: 'Proyecto hecho de principio a fin por mí.' },
+    { slug: 'plan-cooper', group: 'Audiovisual', kind: 'spot', teamwork: true, status: 'revision', title: 'Plan Cooper', client: 'Plan Cooper', piece: 'Campaña audiovisual para redes', year: null, duration: '1:11',
+      roles: ['Estrategia creativa', 'Storytelling', 'Comunicación audiovisual'], ghost: 'Plan Cooper', bg: '#0F1424', line: 'Serie para redes · Estrategia creativa · Storytelling',
+      /* Previa provisional hecha con dos fotogramas reales (acercamiento lento); se sustituye por un loop del vídeo cuando llegue el original. */
+      poster: 'media/loop-pc2-hd.jpg', loop: 'media/loop-pc2-hd.mp4', loopSm: 'media/loop-pc2-sm.mp4', still: 'media/pc-still.jpg',
+      /* Sin copia propia todavía: en la vista previa de Claude se ofrece abrirlo en Vimeo. */
+      videoProvider: 'vimeo', videoSrc: '', videoId: '1248935458',
+      summary: 'Trabajé en el desarrollo creativo y audiovisual de Plan Cooper, la plataforma de salud de Marcus Cooper Walz, triple medallista olímpico.',
+      tagline: 'De la élite olímpica al bienestar de todos.', hook: 'Con Marcus Cooper Walz, triple medallista olímpico.',
+      premise: 'El bienestar no debería ser exclusivo de quienes compiten al más alto nivel.',
+      audience: 'Personas que no necesariamente practican deporte.',
+      brief: 'Plan Cooper es la plataforma de salud y bienestar que fundó el piragüista Marcus Cooper Walz: oro en Río 2016, plata en Tokio 2020 y bronce en París 2024, donde fue abanderado de España. Lleva lo que aprendió en la élite a cualquier persona, con entrenamiento, nutrición y psicología y el acompañamiento de profesionales.',
+      reto: 'Acercar la filosofía de un deportista olímpico a gente que no necesariamente hace deporte. No bastaba con enseñar a un campeón entrenando ni con enumerar servicios: había que generar identificación y confianza, y explicar cómo encaja Plan Cooper en el día a día.',
+      estrategia: { lab: 'Estrategia creativa', title: 'Del alto rendimiento al bienestar cotidiano.', lede: 'La trayectoria de Marcus pone la credibilidad; las personas y sus necesidades, el centro.',
+        items: [['Humanizar la marca.', 'Situaciones, inquietudes y objetivos con los que el espectador se reconozca.'],
+          ['Transmitir confianza.', 'La autoridad de un campeón olímpico, sumada al conocimiento de los profesionales de Plan Cooper.'],
+          ['Hacer accesible el bienestar.', 'Nutrición, entrenamiento y psicología como herramientas para cualquiera, no solo para deportistas.'],
+          ['Convertir servicios en historias.', 'Relatos que despierten interés y enseñen el valor de un acompañamiento personalizado, en lugar de mensajes que solo informan.']] },
+      desarrollo: { lab: 'Desarrollo', title: 'Una serie para redes', text: 'La campaña se planteó como una serie de 15 piezas para redes, sobre todo Instagram, construida sobre los tres pilares de Plan Cooper: deporte, nutrición y psicología. Con Marcus Cooper y el nutricionista deportivo Alejandro Bendito, combina mensajes directos a cámara, recursos gráficos y situaciones cotidianas en formato vertical, pensada para enganchar en los primeros segundos y llevar de una necesidad reconocible a una solución.' },
+      frames: [['media/pc-1-intro.jpg', 'Cabecera animada con el texto «Sentirte bien empieza aquí»'], ['media/pc-2-muelle.jpg', 'Marcus Cooper estira los brazos en un embarcadero'], ['media/pc-3-terapia.jpg', 'Rótulo animado «Terapia psicológica» sobre Marcus Cooper'],
+        ['media/pc-4-graficos.jpg', 'Gráficos animados a los lados de Marcus Cooper'], ['media/pc-5-lago.jpg', 'Marcus Cooper en el embarcadero, frente al lago'], ['media/pc-6-logo.jpg', 'Logotipo de Plan Cooper']] },
+    { slug: 'dar-safia', group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', title: 'Un mundo a otro ritmo', client: 'Dar Safia', piece: 'Propuesta de campaña fotográfica',
+      roles: ['Concepto', 'Dirección de arte', 'Tratamiento fotográfico'], ghost: 'Dar Safia', bg: '#1C150F',
+      poster: 'media/ds-triptico.jpg', pos: '50% 46%', cover: 'media/ds-cartel-1.jpg', coverPos: '50% 100%', line: 'Campaña fotográfica · Dirección de arte', context: 'Proyecto académico', note: 'Proyecto académico sobre un restaurante real.',
+      summary: 'Propuesta de campaña y tratamiento fotográfico para Dar Safia, un restaurante árabe de Alicante.',
+      tagline: 'Para cuando el día pida pausa.',
+      premise: 'Entrar en Dar Safia es cambiar de ritmo.',
+      audience: 'Adultos de Alicante con una vida ajetreada que buscan parar, comer bien y desconectar.',
+      hero: ['media/ds-triptico.jpg', 'Los tres carteles de la campaña de Dar Safia, uno junto a otro', 1.92],
+      story: [['La marca.', 'Dar Safia cocina recetas tradicionales, té y especias en un ambiente tranquilo. Ya tenía elementos reconocibles —estética árabe, verdes y dorados, cercanía—, así que la campaña potencia lo que ya es.'],
+        ['La oportunidad.', 'Comunicar no solo los platos, sino lo que se vive alrededor de ellos: un refugio cálido dentro de la rutina.'],
+        ['Los carteles.', '«Para cuando el día pida pausa», «El sabor árabe se toma su tiempo» y «Lo bueno sabe mejor sin prisa»: el contraste con la calle, el ritual del té y la mesa.']],
+      decisions: { lab: 'Dirección de arte', title: 'Fuera, prisa. Dentro, calma.', lede: 'Cada decisión visual sirve al contraste entre la calle y el interior del restaurante.',
+        items: [['Dos mundos en una imagen.', 'La ventana separa la calle, en azules fríos y movimiento, de la mesa, el té y la luz dorada del interior.'],
+          ['Una paleta que abriga.', 'Dorado, ámbar, ocre, madera y verde profundo, como la luz de las lámparas, el té y la cerámica. El azul frío solo aparece fuera.'],
+          ['Alguien en quien reconocerse.', 'Una persona de 35 a 45 años, mediterránea, con una vida ajetreada y una actitud natural: alguien de Alicante que podría entrar después de un día intenso.'],
+          ['Una producción posible.', 'En el propio restaurante, fuera de las horas de servicio y con sus objetos reales, con un fotógrafo comercial de Alicante especializado en gastronomía.']] },
+      gallery: { lab: 'Referencias y aplicaciones', title: 'El mundo de Dar Safia', rows: [
+        [['media/ds-referencias.jpg', 'Moodboard de referencias: comida, lámparas, patios y salones árabes con luz cálida', 1.827, 'Referencias: luz dorada, vapor, cerámica, madera y espacios íntimos.'], ['media/ds-referencias-2.jpg', 'Referencias de caligrafía, celosías y libros antiguos', 2.021]],
+        [['media/ds-aplicaciones.jpg', 'Aplicaciones de la campaña en el perfil de Instagram y en historias', 2.117, 'La campaña en redes.']]] }, },
+    { slug: 'caliche-logotipo', group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', size: 's', title: 'Lo importante no se mueve solo', client: 'Caliche', piece: 'Logotipo tipográfico',
+      roles: ['Logotipo', 'Tipografía', 'Cartel'], ghost: 'Caliche', bg: '#A8302B',
+      poster: 'media/ca-cartel.jpg', pos: '50% 50%', card: 'media/ca-card.jpg', line: 'Logotipo tipográfico · Cartel', context: 'Proyecto académico', note: 'Ejercicio académico: no es la identidad oficial de Caliche.',
+      summary: 'Un logotipo tipográfico para Caliche y la pieza de campaña que nace de él.',
+      tagline: 'Nada importante avanza por sí mismo.',
+      premise: 'Lo importante no se mueve solo.',
+      hero: ['media/ca-cartel.jpg', 'Pieza principal: un camión entre flechas y el texto «Lo importante no se mueve solo» con el logotipo de Caliche', 2.087],
+      story: [['La marca.', 'Caliche es una empresa de transporte y logística que trabaja para que lo que importa llegue a su destino. El claim lo resume: siempre hay una estructura que lo hace posible.'],
+        ['La propuesta.', 'Un logotipo tipográfico con la flecha dentro del propio nombre, y una pieza principal que lleva esa idea de avance a la valla, la marquesina y el camión.']],
+      decisions: { lab: 'Tipografía', title: 'Del tipo al logotipo', lede: 'Apotek Wide Black, de Dyana Weissman (Kerns & Cairns), ajustada a mano.',
+        items: [['Una letra con peso.', 'Ancha, compacta y contundente: transmite la solidez y la seguridad que se esperan de una empresa de transporte.'],
+          ['Más rígida, más bloque.', 'Cambié terminaciones redondeadas por cortes rectos, cuadré contraformas y aplané remates para que el nombre se leyera como una pieza estable.'],
+          ['La E se convierte en flecha.', 'Reduje el brazo medio de la E y, a partir de ahí, construí la flecha final: dirección y avance dentro del propio nombre.'],
+          ['Un cartel de vanguardia.', 'Formas planas, geometría, contraste y flechas que se repiten alrededor del camión, con el cartel constructivista, el Normandie de Cassandre y la flecha de FedEx como referencias.']] },
+      gallery: { lab: 'Logotipo y aplicaciones', title: 'Del nombre a la carretera', rows: [
+        [['media/ca-ajustes.jpg', 'Comparación entre la tipografía original y el logotipo ajustado, con los cuatro cambios señalados', 1.778, 'Los cuatro ajustes sobre la tipografía original.']],
+        [['media/ca-referencias.jpg', 'Referencias: carteles constructivistas, el cartel Normandie y el logotipo de FedEx', 3.293]],
+        [['media/ca-valla.jpg', 'La pieza en una valla publicitaria', 1.87], ['media/ca-marquesina.jpg', 'La pieza en una marquesina de noche', 1.745]],
+        [['media/ca-camion.jpg', 'La pieza en la lona de un camión', 2.189]]] }, },
+    { slug: 'civismo', group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', size: 's', title: 'No le pases tu marrón', client: 'Campaña de civismo', piece: 'Campaña ilustrada', cardLab: 'Campaña ilustrada de civismo', homeTitle: 'No le pases tu marrón', line: 'Campaña de civismo · Ilustración · Lettering',
+      roles: ['Ilustración', 'Lettering', 'Campaña gráfica'], ghost: 'Monstruos', bg: '#F2B705',
+      poster: 'media/il-triptico.jpg', pos: '50% 50%', card: 'media/il-card-basura.jpg', cardShade: 'deep', nextImg: 'media/il-next.jpg', nextPos: '50% 55%', context: 'Proyecto académico', brand: 'Ayuntamiento de Murcia (propuesta)', note: 'Proyecto académico: no es una campaña del Ayuntamiento de Murcia.',
+      summary: 'Una campaña ilustrada de civismo que convierte tres malos hábitos en monstruos para que no se puedan ignorar.',
+      tagline: 'Tres malos hábitos, tres monstruos.',
+      premise: 'El monstruo aparece con un gesto pequeño que normalizamos día tras día.',
+      hero: ['media/il-triptico.jpg', 'Los tres carteles de la campaña: «No le pases tu marrón», «No lo tires que canta» y «Que tu colilla no lo despierte»', 1.92],
+      story: [['La idea.', 'Cada pieza enseña la consecuencia final del descuido y la traduce en un mensaje breve y humano. El tono es directo y con humor, con un fondo de convivencia y responsabilidad compartida.'],
+        ['El objetivo.', 'Que la gente se reconozca, reaccione y cambie un gesto concreto.']],
+      decisions: { lab: 'Ilustración', title: 'Del boceto al cartel', lede: 'Tres hábitos, tres monstruos, tres frases.',
+        items: [['Más claro que recargado.', 'Empecé con un estilo de cómic con mucho trazo y textura, pero competía con la frase. Lo llevé a siluetas limpias y simples, con el foco en la idea.'],
+          ['Un lettering de cine de terror.', 'Letras condensadas y verticales, con una forma ondulada que añade tensión y guiña a los carteles clásicos de monstruos.'],
+          ['Justo antes del problema.', 'Un pie a punto de pisar, una bolsa olvidada en el parque que crece como un monstruo y un incendio que nace de una colilla: la consecuencia se entiende en un segundo.']] },
+      gallery: { lab: 'Proceso y piezas', title: 'Del boceto a la calle', rows: [
+        [['media/il-moodboard.jpg', 'Moodboard de personajes de cómic y estudios de expresiones', 0.851, 'Primer camino: más cómic y más textura.'], ['media/il-lettering.jpg', 'Referencia tipográfica y versión final del lettering', 1.778, 'El lettering, de la referencia a la versión final.']],
+        [['media/il-bocetos-lapiz.jpg', 'Tres primeros bocetos a lápiz', 2.246, 'Primeros bocetos.']],
+        [['media/il-bocetos.jpg', 'Tres bocetos finales en color', 1.91, 'Bocetos finales.']],
+        [['media/il-mupi.jpg', 'El cartel amarillo en un mupi de calle', 1.488], ['media/il-banderola.jpg', 'Banderolas de la campaña en una farola', 1.333]],
+        [['media/il-flyer.jpg', 'Flyers de la campaña sobre un banco metálico', 1.5], ['media/il-stickers.jpg', 'Pegatinas de los tres monstruos', 2.187]]] }, },
+    { slug: 'camper', hidden: true, group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', size: 's', title: 'Pensar con los ojos', client: 'Camper', piece: 'Imagen publicitaria conceptual',
+      roles: ['Concepto', 'Dirección de arte'], ghost: 'Camper', bg: '#C98A3A',
+      poster: 'media/cp-pina.jpg', pos: '50% 40%', card: 'media/cp-card.jpg', context: 'Proyecto académico · Máster en Dirección de Arte, LABASAD', note: 'Ejercicio conceptual sobre Camper: no es una campaña encargada por la marca.',
+      summary: 'Una imagen publicitaria conceptual para Camper: una piña exploradora, unas zapatillas y una idea.',
+      tagline: 'Una piña exploradora, unas zapatillas y una idea.',
+      premise: '¿Y si incluso una piña quisiera salir a conquistar el mundo?',
+      hero: ['media/cp-pina.jpg', 'Una piña con brazos y piernas, calzada con zapatillas Camper, sostiene una bandera roja de Camper y un hacha sobre una duna al atardecer', 0.5625],
+      story: [['La oportunidad.', 'Una foto de producto enseña cómo es una zapatilla. Una idea puede darle personalidad, despertar curiosidad y asociarla a la marca.'],
+        ['La propuesta.', 'Una piña convertida en un pequeño explorador que lleva las zapatillas como parte de su identidad. La bandera de Camper y un paisaje árido completan una historia que se entiende de un vistazo y tiene una segunda lectura.']],
+      decisions: { lab: 'Dirección de arte', title: 'Creatividad al servicio de la marca', lede: 'La escena es surrealista, pero cada decisión tiene una intención.',
+        items: [['Un personaje imposible.', 'La piña aporta humor y sorpresa para detener la mirada.'],
+          ['El producto, en el centro.', 'Las zapatillas siguen reconocibles y en primer plano: la historia está al servicio de lo que se comunica.'],
+          ['Una marca que se reconoce.', 'La bandera roja es el mayor contraste de la imagen y la une a Camper al instante.'],
+          ['Un universo coherente.', 'Luz cálida, tonos tierra y texturas orgánicas integran personaje y calzado en una misma imagen.'],
+          ['Una escala casi épica.', 'El punto de vista bajo convierte una escena absurda en una pequeña aventura.']] }, },
+    /* Hueco reservado: no se muestra hasta tener los originales (hidden: false para enseñarlo). */
+    { slug: null, hidden: true, group: 'Diseño gráfico y dirección de arte', kind: 'soon', title: 'Identidad de marca', client: 'Diseño gráfico', piece: 'Caso de identidad',
+      roles: ['Identidad visual', 'Sistema gráfico'], ghost: 'próximamente', bg: '#131313' }
+  ];
+  const bySlug = Object.fromEntries(work.filter(w => w.slug).map(w => [w.slug, w]));
+  const shown = work.filter(w => !w.hidden);
+  const total = String(shown.length).padStart(2, '0');
+  /* Lo que falta por confirmar no se enseña en la web: se apunta en el registro y aparece cuando se sepa. */
+  const known = (t) => Boolean(t) && !/por confirmar/i.test(t);
+  /* «Cliente — Título», salvo cuando el cliente y el título coinciden o es el TFM. */
+  /* Origen visible en tarjetas y fichas: lo académico no se confunde con un encargo de la marca. */
+  const fullName = (p, sep = ' — ') => (p.client === 'TFM LABASAD' || p.kind === 'soon' || p.client === p.title) ? p.title : p.client + sep + p.title;
+
+  const REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let stored = null;
+  try { stored = sessionStorage.getItem('mb-motion'); } catch (e) { stored = null; }
+  let motionOff = stored ? stored === 'off' : REDUCED;
+
+  const media = (p, cls) => {
+    if (p.loop && !REDUCED) return `<video class="${cls}" data-loop="${p.loop}"${p.loopSm ? ` data-loop-sm="${p.loopSm}"` : ''}${p.poster ? ` poster="${p.poster}"` : ''} muted loop playsinline preload="none" aria-hidden="true" disablepictureinpicture></video>`;
+    if (p.poster) return `<img class="${cls}" src="${p.poster}" alt="" loading="lazy"${p.pos ? ` style="object-position:${p.pos}"` : ''}>`;
+    return `<span class="light" aria-hidden="true"></span><span class="ghost ${p.ghostSans ? 'sans' : 'ser'}" aria-hidden="true">${p.ghost}</span>`;
+  };
+
+  /* Loops mudos: se cargan cerca de la pantalla, se pausan fuera de ella y respetan la pausa general. */
+  const playSafe = (v) => { const pr = v.play(); if (pr && pr.catch) pr.catch(() => {}); };
+  /* Loops en HD (1920) en pantallas grandes y a 960 en móvil. */
+  const SMALL = window.matchMedia && window.matchMedia('(max-width: 760px)').matches;
+  const loopSrc = (v) => (SMALL && v.dataset.loopSm) || v.dataset.loop;
+  const loopIO = 'IntersectionObserver' in window ? new IntersectionObserver((list) => {
+    list.forEach(en => {
+      const v = en.target;
+      v.dataset.vis = en.isIntersecting ? '1' : '';
+      if (en.isIntersecting) { if (!v.src) v.src = loopSrc(v); if (!motionOff) playSafe(v); }
+      else if (v.src) v.pause();
+    });
+  }, { rootMargin: '200px 0px' }) : null;
+  const setupLoops = (root) => root.querySelectorAll('video[data-loop]').forEach(v => {
+    if (loopIO) loopIO.observe(v); else { v.src = loopSrc(v); if (!motionOff) v.autoplay = true; }
+  });
+
+  /* Una sola línea pequeña por tarjeta: qué es y qué hice («Spot · Guion · Dirección · Montaje»). */
+  const line = (p) => p.line || [p.piece, ...p.roles].join(' · ');
+  const panel = (p, feat) => {
+    const inner = `${media(p, 'media')}<span class="shade" aria-hidden="true"></span>
+      <div class="meta"><div class="t"><h3 class="ttl">${p.homeTitle || fullName(p)}</h3>${p.hook ? `<span class="cpt">${p.hook}</span>` : ''}<span class="lab line">${line(p)}</span></div>
+      <span class="go" aria-hidden="true">→</span></div>`;
+    const cls = `panel${feat ? ' feat' : ''}`;
+    return p.slug
+      ? `<a class="${cls}" href="#${p.slug}" style="background-color:${p.bg}">${inner}</a>`
+      : `<div class="${cls}" style="background-color:${p.bg}">${inner}</div>`;
+  };
+  /* Diseño: la pieza en su proporción y el texto debajo, como en un estudio de diseño. */
+  const gItem = (p, wide) => `<a class="gi${wide ? ' wide' : ''}" href="#${p.slug}">
+      <span class="gi-m"><img src="${p.cover || p.card || p.poster}" alt="" loading="lazy" style="object-position:${p.coverPos || '50% 50%'}"></span>
+      <span class="gi-t"><span><h3 class="gi-n">${p.homeTitle || fullName(p)}</h3><span class="lab">${line(p)}</span></span><span class="go" aria-hidden="true">→</span></span>
+    </a>`;
+
+  /* Misma marca, selección contextualizada: #para-productora pone delante los spots; #para-agencia, la dirección de arte y la identidad. */
+  const VARIANTS = {
+    'para-productora': { order: ['Audiovisual', 'Diseño gráfico y dirección de arte'] },
+    'para-agencia': { order: ['Diseño gráfico y dirección de arte', 'Audiovisual'] }
+  };
+  let variant = null;
+  try { variant = sessionStorage.getItem('mb-variant'); } catch (e) { variant = null; }
+  /* Orden vigente (según la variante): lo usan los paneles y el «siguiente caso». */
+  const ordered = () => {
+    const v = VARIANTS[variant];
+    const order = v ? v.order : ['Audiovisual', 'Diseño gráfico y dirección de arte'];
+    return order.flatMap(g => shown.filter(w => w.group === g));
+  };
+  /* Dos lenguajes: el audiovisual, a sangre y en movimiento (el primero, más grande); el diseño, en galería. */
+  const renderPanels = () => {
+    const out = [];
+    const groups = [...new Set(ordered().map(p => p.group))];
+    groups.forEach(g => {
+      const list = ordered().filter(p => p.group === g && p.home !== false);
+      const av = g === 'Audiovisual';
+      out.push(`<h2 class="grp wrap lab" id="${av ? 'grp-av' : 'grp-dg'}"><span>${g}</span>${av ? '' : '<span>Proyectos académicos</span>'}</h2>`);
+      if (av) list.forEach((p, i) => out.push(panel(p, i === 0)));
+      else out.push(`<div class="wk wrap">${list.map((p, i) => gItem(p, i === 0)).join('')}</div>`);
+    });
+    document.getElementById('panels').innerHTML = out.join('');
+    setupLoops(document.getElementById('panels'));
+  };
+  renderPanels();
+
+  /* Siguiente caso: el que viene después en el orden vigente; del último se vuelve al primero. */
+  const nextPanel = (p) => {
+    const list = ordered().filter(w => w.slug);
+    const nextP = (p.sibling && bySlug[p.sibling] && list.indexOf(bySlug[p.sibling]) > list.indexOf(p)) ? bySlug[p.sibling] : list[(list.indexOf(p) + 1) % list.length];
+    const label = nextP.slug === p.sibling || nextP.sibling === p.slug ? 'El otro spot de la campaña' : 'Siguiente caso';
+    return `<a class="panel next${nextP.cardShade ? ' ' + nextP.cardShade : ''}" href="#${nextP.slug}" style="background-color:${nextP.bg}">
+      ${nextP.nextImg ? `<img class="media" src="${nextP.nextImg}" alt="" loading="lazy" style="object-position:${nextP.nextPos || '50% 50%'}">` : media(nextP, 'media')}<span class="shade" aria-hidden="true"></span>
+      <span class="meta"><span class="t"><span class="lab">${label}</span><span class="ttl">${fullName(nextP)}</span><span class="lab roles">${nextP.roles.join(' · ')}</span></span><span class="btn">Ver el caso →</span></span>
+    </a>`;
+  };
+
+  const pend = (t) => `<span class="pend">${t}</span>`;
+  /* Cierre del caso: si fue en equipo, se dice y se nombra mi parte; si es académico, la aclaración. */
+  const endnote = (p) => {
+    const t = p.teamwork ? 'Proyecto hecho en equipo.' : (p.note || '');
+    /* Al acabar un caso, el siguiente paso natural es escribir: sin volver a la portada. */
+    return `<section class="sec end"><div class="box end-in">${t ? `<p class="endnote">${t}</p>` : '<span></span>'}<a class="talk" href="mailto:benaini.cm@gmail.com">¿Hablamos? <span class="m">benaini.cm@gmail.com</span> <span aria-hidden="true">→</span></a></div></section>`;
+  };
+  /* Decisiones clave: una por fase firmada. Rellena p.decisiones = { guion: ['Titular', 'Por qué'], ... } y sustituye la pista. */
+  const decisions = (p) => {
+    const d = p.decisiones || {};
+    const out = [{ k: 'guion', ph: 'Guion', hint: 'Una decisión de escritura: estructura, diálogo o punto de vista.' },
+      { k: 'direccion', ph: p.roles.includes('Grabación') ? 'Dirección y grabación' : 'Dirección', hint: 'Una decisión de puesta en escena: tono, encuadre o dirección de intérpretes.' }];
+    if (p.roles.includes('Montaje')) out.push({ k: 'montaje', ph: 'Montaje', hint: 'Una decisión de ritmo o de estructura en la sala de edición.' });
+    return out.map(o => ({ ...o, txt: d[o.k] || null }));
+  };
+  /* Casos de diseño y dirección de arte: imagen principal, idea, decisiones y piezas. */
+  const designView = (p) => {
+    const [hs, ha, hr] = p.hero;
+    const fig = (f) => `<figure style="--a:${f[2]}"><img src="${f[0]}" alt="${f[1]}"${f[3] ? ` data-cap="${f[3]}"` : ''} loading="lazy" width="${Math.round(1600 * Math.min(f[2], 2))}" height="${Math.round(1600 * Math.min(f[2], 2) / f[2])}"></figure>`;
+    const n = p.decisions.items.length;
+    return `
+    <section class="case-h">
+      <span class="bg" aria-hidden="true">${p.ghost}</span>
+      <p class="lab" style="position:relative;margin:0"><a href="#inicio" style="text-decoration:none">Inicio</a> / <a href="#proyectos" style="text-decoration:none">Proyectos</a> / <span class="red">${fullName(p)}</span></p>
+      <h1 class="serif it" tabindex="-1">${p.title}</h1>
+      <p class="sum">${p.summary}</p>
+    </section>
+    <section class="wrap" style="padding-block:clamp(40px,5vw,72px)">
+      <figure class="dhero${hr < 1 ? ' v' : ''}" style="--a:${hr}"><img src="${hs}" alt="${ha}" width="${hr < 1 ? 1080 : 1920}" height="${Math.round((hr < 1 ? 1080 : 1920) / hr)}"></figure>
+    </section>
+    <section class="ficha"><dl>
+      <div><dt class="lab">Marca</dt><dd>${p.brand || p.client}</dd></div>
+      <div><dt class="lab">Pieza</dt><dd>${p.piece}</dd></div>
+      <div><dt class="lab">Mis funciones</dt><dd>${p.roles.join(' · ')}</dd></div>
+      <div><dt class="lab">Contexto</dt><dd>${p.context}</dd></div>
+    </dl></section>
+    <section class="sec idea" style="border-top:0">
+      <div class="box" data-r>
+        <div class="lead2"><div><h2 class="lab red">La idea</h2><p class="quote serif">${p.premise}</p></div><p class="ctx"><b>${p.story[0][0]}</b> ${p.story[0][1]}</p></div>
+        <details class="more">
+          <summary><span>Cómo lo hice</span><span class="pl" aria-hidden="true"></span></summary>
+          <div class="more-in">
+            ${p.story.length > 1 ? `<div class="story">${p.story.slice(1).map(t => `<p><b>${t[0]}</b> ${t[1]}</p>`).join('')}</div>` : ''}
+            <h3 class="lab red more-h">${p.decisions.lab}</h3>
+            <p class="more-t serif">${p.decisions.title}</p>
+            <p class="lede">${p.decisions.lede}</p>
+            <div class="grid3${n === 4 ? ' grid4' : ''}">${p.decisions.items.map((d, i) => `<article class="dec"><span class="n" aria-hidden="true">${i + 1}</span><h4>${d[0]}</h4><p>${d[1]}</p></article>`).join('')}</div>
+          </div>
+        </details>
+      </div>
+    </section>
+    ${p.gallery ? `<section class="sec">
+      <div class="box" style="max-width:1240px" data-r>
+        <h2 class="lab red" style="margin-bottom:24px">${p.gallery.lab}</h2>
+        <div class="gal">${p.gallery.rows.map(r => `<div class="r">${r.map(fig).join('')}</div>`).join('')}</div>
+      </div>
+    </section>` : ''}
+    ${endnote(p)}
+    ${nextPanel(p)}`;
+  };
+
+  const spotView = (p) => {
+    const dec = decisions(p);
+    return `
+    <section class="case-h">
+      <span class="bg" aria-hidden="true">${p.ghost}</span>
+      <p class="lab" style="position:relative;margin:0"><a href="#inicio" style="text-decoration:none">Inicio</a> / <a href="#proyectos" style="text-decoration:none">Proyectos</a> / <span class="red">${fullName(p)}</span></p>
+      <h1 class="serif it" tabindex="-1">${p.title}</h1>
+      <p class="sum">${p.summary}</p>
+      ${p.status === 'borrador' ? '<div class="tags"><span class="tag draft">Ficha en borrador</span></div>' : ''}
+    </section>
+    <section class="wrap" style="padding-block:clamp(40px,5vw,72px)">
+      <div class="box">
+        <figure class="player" style="margin:0;background:${p.bg}">
+          ${(p.still || p.poster) ? `<img src="${p.still || p.poster}" alt="Fotograma de «${fullName(p)}»">` : `<span class="light" aria-hidden="true"></span><span class="ghost" aria-hidden="true">${p.ghost}</span>`}
+          <button class="play" type="button" aria-label="Reproducir «${fullName(p)}», con sonido" data-play data-title="${fullName(p)}" data-provider="${p.videoProvider}" data-src="${p.videoSrc || ''}" data-id="${p.videoId || ''}"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+        </figure>
+        ${p.videoProvider === 'vimeo' && p.videoId ? `<p class="lab via"><a href="https://vimeo.com/${p.videoId}" target="_blank" rel="noopener">Ver en Vimeo ↗<span class="sr"> (se abre en otra pestaña)</span></a></p>` : ''}
+      </div>
+    </section>
+    <section class="ficha"><dl>
+      <div><dt class="lab">Cliente</dt><dd>${p.client}</dd></div>
+      <div><dt class="lab">Pieza</dt><dd>${p.piece}</dd></div>
+      ${p.year ? `<div><dt class="lab">Año</dt><dd>${p.year}</dd></div>` : ''}
+      ${p.duration ? `<div><dt class="lab">Duración</dt><dd>${p.duration} <span class="min">· 16:9</span></dd></div>` : ''}
+      <div><dt class="lab">Mis funciones</dt><dd>${p.roles.join(' · ')}</dd></div>
+      ${known(p.team) ? `<div><dt class="lab">Equipo</dt><dd>${p.team}</dd></div>` : ''}
+    </dl></section>
+    <section class="sec idea" style="border-top:0">
+      <div class="box" data-r>
+        <div class="lead2"><div><h2 class="lab red">La idea</h2><p class="quote serif">${p.premise}</p></div><p class="ctx"><b>El encargo.</b> ${p.brief}</p></div>
+        <details class="more">
+          <summary><span>Cómo lo hice</span><span class="pl" aria-hidden="true"></span></summary>
+          <div class="more-in">
+            <div class="story"><p><b>El reto.</b> ${p.reto}</p></div>
+            ${p.estrategia ? `<h3 class="lab red more-h">${p.estrategia.lab}</h3>
+            <div class="grid3 grid4">${p.estrategia.items.map((d, i) => `<article class="dec"><span class="n" aria-hidden="true">${i + 1}</span><h4>${d[0]}</h4><p>${d[1]}</p></article>`).join('')}</div>
+            ${p.desarrollo ? `<h3 class="lab red more-h">${p.desarrollo.lab}</h3><div class="story"><p>${p.desarrollo.text}</p></div>` : ''}` : `<h3 class="lab red more-h">Decisiones</h3>
+            <div class="grid3">${dec.filter(d => d.txt).map((d, i) => `<article class="dec"><span class="n" aria-hidden="true">${i + 1}</span><span class="lab ph">${d.ph}</span><h4>${d.txt[0]}</h4><p>${d.txt[1]}</p></article>`).join('')}</div>`}
+          </div>
+        </details>
+      </div>
+    </section>
+    <section class="sec">
+      <div class="box" data-r>
+        <h2 class="lab red" style="margin-bottom:24px">Fotogramas</h2>
+        <div class="frames">${p.frames ? p.frames.map(f => `<figure><img src="${f[0]}" alt="${f[1]}" width="1600" height="800" loading="lazy"></figure>`).join('') : [0, 1, 2, 3, 4, 5].map(i => `<div class="tile" style="aspect-ratio:2/1;background:${['#1C1C1C', '#202020', '#191919', '#222222', '#1A1A1A', '#1E1E1E'][i]}"><span class="lab">Plano 0${i + 1}</span></div>`).join('')}</div>
+      </div>
+    </section>
+    ${p.difusion || p.aprendizaje ? `<section class="sec">
+      <div class="box two" data-r>
+        <div style="flex-basis:300px"><span class="lab red">Resultado</span><h2 class="serif" style="margin-bottom:12px">Versiones y difusión</h2></div>
+        <div class="story">
+          ${p.difusion ? `<p>${p.difusion}</p>` : ''}
+          ${p.aprendizaje ? `${p.difusion ? '<i aria-hidden="true"></i>' : ''}<p><b>Qué aprendí.</b> ${p.aprendizaje}</p>` : ''}
+        </div>
+      </div>
+    </section>` : ''}
+    ${endnote(p)}
+    ${nextPanel(p)}`;
+  };
+
+
+  /* Visor: las imágenes de los casos se amplían. Flechas, Escape, deslizar y volver a la imagen de origen al cerrar. */
+  const lb = document.getElementById('lb');
+  const lbImg = lb.querySelector('figure img'), lbCap = lb.querySelector('figcaption'), lbN = lb.querySelector('.lb-c');
+  let lbList = [], lbI = 0, lbFrom = null;
+  const zoomables = (root) => [...root.querySelectorAll('figure:not(.player):not(.retrato) img')].filter(im => !im.closest('.panel'));
+  const armZoom = (root) => {
+    if (!lb.showModal) return;
+    zoomables(root).forEach(im => {
+      if (im.dataset.z) return;
+      im.dataset.z = '1'; im.tabIndex = 0; if (im.parentElement.tagName === 'FIGURE') im.parentElement.classList.add('zm'); im.setAttribute('role', 'button'); im.setAttribute('aria-haspopup', 'dialog');
+      im.setAttribute('aria-label', 'Ampliar: ' + (im.alt || 'imagen'));
+    });
+  };
+  const lbShow = (i, dir) => {
+    lbI = (i + lbList.length) % lbList.length;
+    const im = lbList[lbI];
+    const fc = im.closest('figure') ? im.closest('figure').querySelector('figcaption') : null;
+    const put = () => {
+      lbImg.src = im.currentSrc || im.src; lbImg.alt = im.alt;
+      lbCap.textContent = fc ? fc.textContent : (im.dataset.cap || '');
+      lbN.textContent = `${String(lbI + 1).padStart(2, '0')} / ${String(lbList.length).padStart(2, '0')}`;
+      lbImg.classList.remove('swap');
+    };
+    if (dir && !REDUCED) { lbImg.classList.add('swap'); setTimeout(put, 160); } else put();
+    [1, -1].forEach(d => { const n = lbList[(lbI + d + lbList.length) % lbList.length]; if (n && n !== im) { const x = new Image(); x.src = n.currentSrc || n.src; } });
+  };
+  const lbOpen = (im) => {
+    lbList = zoomables(im.closest('main') || document); lbFrom = im;
+    lb.classList.toggle('solo', lbList.length < 2);
+    lbShow(Math.max(0, lbList.indexOf(im)));
+    document.documentElement.classList.add('lb-on');
+    lb.showModal();
+  };
+  lb.addEventListener('close', () => {
+    document.documentElement.classList.remove('lb-on');
+    if (lbFrom && document.contains(lbFrom)) lbFrom.focus({ preventScroll: true });
+    lbFrom = null;
+  });
+  lb.querySelector('.lb-x').addEventListener('click', () => lb.close());
+  lb.querySelector('.lb-p').addEventListener('click', () => lbShow(lbI - 1, -1));
+  lb.querySelector('.lb-n').addEventListener('click', () => lbShow(lbI + 1, 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb || e.target === lb.querySelector('figure')) lb.close(); });
+  lb.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' && lbList.length > 1) { e.preventDefault(); lbShow(lbI + 1, 1); }
+    else if (e.key === 'ArrowLeft' && lbList.length > 1) { e.preventDefault(); lbShow(lbI - 1, -1); }
+  });
+  let tx = null, ty = 0;
+  lb.addEventListener('touchstart', (e) => { if (e.touches.length === 1) { tx = e.touches[0].clientX; ty = e.touches[0].clientY; } else tx = null; }, { passive: true });
+  lb.addEventListener('touchend', (e) => {
+    if (tx === null || lbList.length < 2 || (window.visualViewport && window.visualViewport.scale > 1.05)) { tx = null; return; }
+    const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; tx = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) lbShow(lbI + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+  }, { passive: true });
+  document.addEventListener('click', (e) => { const im = e.target.closest && e.target.closest('img[data-z]'); if (im) { e.preventDefault(); lbOpen(im); } });
+  document.addEventListener('keydown', (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-z]')) { e.preventDefault(); lbOpen(e.target); } });
+
+  const top = document.getElementById('top');
+  const menu = document.getElementById('menu');
+  const burger = document.querySelector('.burger');
+  const views = { inicio: document.getElementById('v-inicio'), spot: document.getElementById('v-spot') };
+  let inCase = false;
+  let homeY = 0;
+
+  const solid = () => top.classList.toggle('solid', inCase || window.scrollY > 40);
+  /* Al cambiar de vista se salta sin animación; el desplazamiento suave queda para moverse dentro de la portada. */
+  const instant = (fn) => { const el = document.documentElement; el.style.scrollBehavior = 'auto'; void el.offsetHeight; fn(); el.style.scrollBehavior = ''; };
+  const jump = (y) => instant(() => { try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); } catch (e) { window.scrollTo(0, y); } });
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+  const reveal = () => {
+    const els = document.querySelectorAll('main:not([hidden]) [data-r]:not(.in)');
+    if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+    const io = new IntersectionObserver((list) => {
+      list.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(e => io.observe(e));
+  };
+
+  /* El reproductor solo se carga al pulsar. Con sonido, porque lo pide quien pulsa. */
+  const embed = (b) => {
+    const { provider, src, id } = b.dataset;
+    const ttl = b.dataset.title || 'Vídeo';
+    if (provider === 'file' && src) return `<video src="${src}" controls autoplay playsinline></video>`;
+    if (provider === 'vimeo' && id) return `<iframe src="https://player.vimeo.com/video/${id}?autoplay=1&dnt=1&title=0&byline=0&portrait=0&color=f0503f" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="${ttl}"></iframe>`;
+    if (provider === 'youtube' && id) return `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${ttl}"></iframe>`;
+    return src ? `<video src="${src}" controls autoplay playsinline></video>` : '';
+  };
+  /* En el visor de Claude la web va dentro de un marco aislado: los reproductores de otras webs están bloqueados
+     y los enlaces que piden pestaña nueva no se abren. En un dominio propio (sin marco) todo funciona como siempre. */
+  const FRAMED = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+  if (FRAMED) document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a[target="_blank"]');
+    if (a) a.removeAttribute('target');
+  }, true);
+  const bindPlayers = (root) => {
+    root.querySelectorAll('[data-play]').forEach(b => {
+      const fig = b.parentElement;
+      const still = fig.querySelector('img') ? fig.querySelector('img').getAttribute('src') : '';
+      const playFile = () => {
+        fig.innerHTML = `<video src="${b.dataset.src}" controls autoplay playsinline></video>`;
+        const v = fig.querySelector('video'); if (v) v.focus();
+      };
+      const offerVimeo = () => {
+        fig.innerHTML = `${still ? `<img src="${still}" alt="">` : ''}<div class="novid"><p>Este vídeo se ve en Vimeo.</p><a class="btn solid" href="https://vimeo.com/${b.dataset.id}" target="_blank" rel="noopener">Verlo en Vimeo ↗<span class="sr"> (se abre en otra pestaña)</span></a></div>`;
+        const a = fig.querySelector('.novid a'); if (a) a.focus();
+      };
+      b.onclick = () => {
+        /* Dentro del marco: directamente la copia propia; sin copia, el enlace a Vimeo. */
+        if (FRAMED && b.dataset.provider !== 'file') { if (b.dataset.src) playFile(); else if (b.dataset.id) offerVimeo(); return; }
+        const html = embed(b);
+        if (!html) return;
+        fig.innerHTML = html;
+        const el = fig.querySelector('iframe,video'); if (el) el.focus();
+        /* Si el entorno bloquea el reproductor externo, salta la copia propia; sin copia, se ofrece Vimeo. */
+        if (b.dataset.provider !== 'file') {
+          const fallback = (e) => {
+            if (!/vimeo|youtube/.test(e.blockedURI || '')) return;
+            document.removeEventListener('securitypolicyviolation', fallback);
+            if (b.dataset.src) playFile(); else offerVimeo();
+          };
+          document.addEventListener('securitypolicyviolation', fallback);
+          setTimeout(() => document.removeEventListener('securitypolicyviolation', fallback), 8000);
+        }
+      };
+    });
+  };
+
+  /* Recopilatorio de portada: se reproduce solo si se ve, si la portada está activa y si no se ha pausado el movimiento. */
+  const hv = document.getElementById('herovid');
+  const pp = document.getElementById('pp');
+  let heroVisible = true;
+  const syncHero = () => {
+    if (!hv) return;
+    const should = !motionOff && heroVisible && !views.inicio.hidden && !document.hidden;
+    if (should && hv.paused) playSafe(hv); else if (!should && !hv.paused) hv.pause();
+  };
+  if (hv) { hv.autoplay = false; if ('IntersectionObserver' in window) new IntersectionObserver(([en]) => { heroVisible = en.isIntersecting; syncHero(); }, { threshold: 0.05 }).observe(hv); }
+  document.addEventListener('visibilitychange', syncHero);
+  const setMotion = (off, save) => {
+    motionOff = off;
+    pp.setAttribute('aria-pressed', String(off));
+    pp.setAttribute('aria-label', off ? 'Reanudar el movimiento' : 'Pausar el movimiento');
+    pp.title = pp.getAttribute('aria-label');
+    if (save) { try { sessionStorage.setItem('mb-motion', off ? 'off' : 'on'); } catch (e) { /* sin almacenamiento */ } }
+    document.querySelectorAll('video[data-loop]').forEach(v => { if (off) v.pause(); else if (v.src && v.dataset.vis) playSafe(v); });
+    syncHero();
+  };
+
+
+  /* «Qué hago»: en escritorio las listas están siempre abiertas; en móvil empiezan plegadas y se abren al tocar. */
+  const capsMq = window.matchMedia('(max-width: 900px)');
+  const caps = [...document.querySelectorAll('.cap')];
+  const syncCaps = () => caps.forEach(d => { d.open = !capsMq.matches; d.querySelector('summary').tabIndex = capsMq.matches ? 0 : -1; });
+  caps.forEach(d => d.querySelector('summary').addEventListener('click', (e) => { if (!capsMq.matches) e.preventDefault(); }));
+  syncCaps();
+  if (capsMq.addEventListener) capsMq.addEventListener('change', syncCaps);
+  pp.addEventListener('click', () => setMotion(!motionOff, true));
+  setMotion(motionOff, false);
+
+  const HOME_TITLE = document.title;
+  const metaDesc = document.querySelector('meta[name="description"]');
+  const HOME_DESC = metaDesc.content;
+  const setMeta = (t, d) => { document.title = t; metaDesc.content = d; };
+  /* «Guion, dirección y montaje»: lista natural en castellano. */
+  const enumera = (xs) => { const l = xs.map((x, i) => i ? x.toLowerCase() : x); return l.length > 1 ? l.slice(0, -1).join(', ') + ' y ' + l[l.length - 1] : l[0]; };
+
+  const show = (key) => { Object.entries(views).forEach(([k, v]) => { v.hidden = k !== key; }); };
+  const enterCase = (key) => {
+    if (!inCase) homeY = window.scrollY;
+    show(key); inCase = true; jump(0);
+    const h1 = views[key].querySelector('h1');
+    if (h1) { h1.setAttribute('tabindex', '-1'); h1.focus({ preventScroll: true }); }
+  };
+
+  /* Distingue un clic en un enlace interno de «atrás/adelante»: al volver atrás se recupera la posición exacta. */
+  let viaLink = false;
+  document.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('a[href^="#"]')) viaLink = true; }, true);
+  const closeMenu = () => { menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); burger.textContent = 'Menú'; };
+  const route = () => {
+    let h = decodeURIComponent((location.hash || '').slice(1));
+    if (h === 'trabajo') h = 'proyectos';
+    const p = bySlug[h];
+    const wasCase = inCase;
+    const byLink = viaLink; viaLink = false;
+    closeMenu();
+    if (lb.open) lb.close();
+    if (VARIANTS[h]) {
+      variant = h;
+      try { sessionStorage.setItem('mb-variant', h); } catch (e) { /* sin almacenamiento: vale para esta visita */ }
+      renderPanels();
+      show('inicio'); inCase = false; jump(wasCase ? homeY : 0);
+      setMeta(HOME_TITLE, HOME_DESC);
+    } else if (p && p.kind === 'spot') {
+      views.spot.innerHTML = spotView(p);
+      bindPlayers(views.spot);
+      armZoom(views.spot);
+      setupLoops(views.spot);
+      enterCase('spot');
+      const fx = enumera(p.roles);
+      setMeta(`${fullName(p, ' · ')} — ${fx} | Mohammed Benaini`, p.client === p.title ? `${p.piece} para ${p.client}: ${fx.toLowerCase()}. El proyecto, la estrategia y la pieza.` : `${p.piece} «${p.title}» para ${p.client}: ${fx.toLowerCase()}. El proyecto, mis decisiones y la pieza final.`);
+    } else if (p && p.kind === 'design') {
+      views.spot.innerHTML = designView(p);
+      armZoom(views.spot);
+      enterCase('spot');
+      setMeta(`${fullName(p, ' · ')} — ${p.piece} | Mohammed Benaini`, p.summary);
+    } else {
+      show('inicio'); inCase = false;
+      setMeta(HOME_TITLE, HOME_DESC);
+      const t = h ? document.getElementById(h) : null;
+      if (wasCase && !byLink) jump(homeY);
+      else if (t) {
+        if (wasCase) { jump(0); requestAnimationFrame(() => instant(() => { try { t.scrollIntoView({ block: 'start', behavior: 'instant' }); } catch (e) { t.scrollIntoView(true); } })); }
+        else requestAnimationFrame(() => t.scrollIntoView({ block: 'start' }));
+      } else if (wasCase) jump(homeY);
+    }
+    solid();
+    reveal();
+    syncHero();
+  };
+
+  burger.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(open));
+    burger.textContent = open ? 'Cerrar' : 'Menú';
+  });
+  /* El menú se cierra al elegir (aunque sea la sección actual), con Escape o al tocar fuera. */
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) closeMenu(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('open')) { closeMenu(); burger.focus(); } });
+  document.addEventListener('click', (e) => { if (menu.classList.contains('open') && !e.target.closest('.top')) closeMenu(); });
+  window.addEventListener('scroll', solid, { passive: true });
+  window.addEventListener('hashchange', route);
+
+  /* Índice 01–04 del recopilatorio: marca de qué proyecto es cada tramo y enlaza a su ficha. */
+  const REEL_P = [['navidad-2025', 'Navidad 2025'], ['ana-lopez', 'Ana López'], ['paco-peyma', 'Paco Peyma']];
+  const REEL = [[0, 0], [1.84, 1], [4.04, 2], [5.88, 0], [7.0, 1], [8.0, 2]];
+  const ix = document.getElementById('reelix');
+  ix.innerHTML = REEL_P.map((r, i) => `<li${i === 0 ? ' class="on"' : ''}><a href="#${r[0]}"><span class="nm">${r[1]}</span><span class="ln" aria-hidden="true"></span></a></li>`).join('');
+  const ixItems = [...ix.children];
+  const now = document.getElementById('heronow'), nowT = document.getElementById('heronow-t'), prog = document.getElementById('heroprog');
+  let curP = 0, ticking = false;
+  const showP = (k) => {
+    ixItems.forEach((li, i) => li.classList.toggle('on', i === k));
+    now.classList.add('is-swapping');
+    setTimeout(() => { nowT.textContent = REEL_P[k][1]; now.href = '#' + REEL_P[k][0]; now.classList.remove('is-swapping'); }, 250);
+  };
+  /* Solo trabaja mientras el vídeo avanza: en pausa no consume. */
+  const tick = () => {
+    if (!hv || hv.paused) { ticking = false; return; }
+    if (hv.duration) {
+      const t = hv.currentTime;
+      let i = 0; while (i + 1 < REEL.length && t >= REEL[i + 1][0]) i++;
+      if (REEL[i][1] !== curP) { curP = REEL[i][1]; showP(curP); }
+      prog.style.transform = `scaleX(${(t / hv.duration).toFixed(4)})`;
+    }
+    requestAnimationFrame(tick);
+  };
+  const startTick = () => { if (!ticking) { ticking = true; requestAnimationFrame(tick); } };
+  if (hv) { hv.addEventListener('playing', startTick); if (!hv.paused) startTick(); }
+
+
+  /* Retrato: el apellido y la luz se mueven un poco distinto que él al desplazarse y con el puntero (profundidad). */
+  const rt = document.getElementById('retrato');
+  if (rt && !REDUCED) {
+    let tx = 0, ty = 0, cx = 0, cy = 0, sy = 0, raf = 0;
+    const fine = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    const frame = () => {
+      raf = 0;
+      if (motionOff) { cx = cy = sy = 0; } else {
+        const r = rt.getBoundingClientRect();
+        const prog = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
+        sy = Math.max(-1, Math.min(1, prog)) * 26;
+        cx += (tx - cx) * 0.08; cy += (ty - cy) * 0.08;
+      }
+      rt.style.setProperty('--px', cx.toFixed(3)); rt.style.setProperty('--py', cy.toFixed(3)); rt.style.setProperty('--sy', sy.toFixed(1));
+      if (!motionOff && (Math.abs(tx - cx) > 0.002 || Math.abs(ty - cy) > 0.002)) raf = requestAnimationFrame(frame);
+    };
+    const kick = () => { if (!raf) raf = requestAnimationFrame(frame); };
+    window.addEventListener('scroll', () => { if (!views.inicio.hidden) kick(); }, { passive: true });
+    if (fine) {
+      const zone = document.getElementById('sobre');
+      zone.addEventListener('pointermove', (e) => { const r = rt.getBoundingClientRect(); tx = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (r.width))); ty = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (r.height))); kick(); });
+      zone.addEventListener('pointerleave', () => { tx = ty = 0; kick(); });
+    }
+    kick();
+  }
+
+  /* Copiar el correo: en muchos ordenadores «mailto» no abre nada. */
+  const cm = document.getElementById('copymail'), cs = document.getElementById('copied');
+  let csT = 0;
+  const said = (t) => { cs.textContent = t; clearTimeout(csT); csT = setTimeout(() => { cs.textContent = ''; }, 2600); };
+  cm.addEventListener('click', async () => {
+    const mail = cm.dataset.mail;
+    try { await navigator.clipboard.writeText(mail); said('· Copiado'); return; } catch (e) { /* sigue con el método antiguo */ }
+    const ta = document.createElement('textarea'); ta.value = mail; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+    document.body.appendChild(ta); ta.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    ta.remove();
+    if (ok) said('· Copiado'); else location.href = 'mailto:' + mail;
+  });
+  document.getElementById('yr').textContent = String(new Date().getFullYear());
+
+  /* Portada: entrada sutil, una vez por carga (con «reducir movimiento» o la pausa, todo a la vista desde el principio). */
+  const copyEl = document.querySelector('.hero-copy');
+  if (copyEl) {
+    const show = () => copyEl.classList.add('show');
+    if (motionOff || REDUCED || views.inicio.hidden) show();
+    else Promise.race([document.fonts ? document.fonts.ready : Promise.resolve(), new Promise(r => setTimeout(r, 1000))]).then(() => requestAnimationFrame(show));
+  }
+
+  route();
+}
+</script>
+</body>
+</html>
