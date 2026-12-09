@@ -64,31 +64,43 @@ video::-webkit-media-controls-start-playback-button{display:none!important;-webk
   .hero-foot .now.is-swapping .t{opacity:0}
   .hero .hero-in{padding-bottom:clamp(40px,7vh,84px)}
 }
-.caps{padding-block:clamp(64px,8vw,128px) clamp(40px,5vw,72px)}
-.caps>h2{margin:0 0 clamp(18px,2vw,28px)}
-.caps-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(240,237,230,.16)}
-.cap{padding:clamp(22px,2.4vw,34px) clamp(20px,2.4vw,40px) 6px 0}
-.cap+.cap{padding-left:clamp(20px,2.4vw,40px);border-left:1px solid rgba(240,237,230,.1)}
-.cap>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:default}
-.cap>summary::-webkit-details-marker{display:none}
-.cap>summary b{font-weight:400;font-size:clamp(30px,2.7vw,44px);line-height:1;letter-spacing:-.035em}
-.cap .pl{display:none}
-.cap ul{margin:clamp(18px,2vw,26px) 0 0;padding:0;list-style:none}
-.cap li{padding:7px 0;font-size:15px;line-height:1.45;color:rgba(240,237,230,.8)}
-.cap-go{display:inline-flex;flex-wrap:wrap;gap:4px 10px;margin-top:14px;padding-block:10px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:none}
-.cap-go span{color:var(--red2);transition:transform .3s ease}
-@media(hover:hover){.cap-go:hover span{transform:translateX(4px)}}
-@media(max-width:900px){
-  .caps-g{grid-template-columns:1fr}
-  .cap,.cap+.cap{padding:0;border-left:0;border-bottom:1px solid rgba(240,237,230,.12)}
-  .cap>summary{min-height:72px;cursor:pointer}
-  .cap>summary b{font-size:30px}
-  .cap .pl{display:block;position:relative;flex:0 0 auto;width:36px;height:36px;border:1px solid rgba(240,237,230,.32);border-radius:50%;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-  .cap .pl::before,.cap .pl::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;margin:-.75px 0 0 -6px;background:var(--ink)}
-  .cap .pl::after{transform:rotate(90deg)}
-  .cap[open] .pl{transform:rotate(45deg);background:var(--red);border-color:var(--red)}
-  .cap ul{margin:0}
-  .cap-go{margin:4px 0 14px}
+/* Qué hago: índice visual. Una frase y una fila por grupo de proyectos: la fila lleva al grupo y cada miniatura, a su caso. */
+.ix{padding-block:clamp(64px,8vw,128px) clamp(40px,5vw,72px)}
+.ix>h2{margin:0;padding-bottom:clamp(18px,2vw,28px);border-bottom:1px solid rgba(240,237,230,.16)}
+.ix-say{margin:clamp(28px,3.2vw,48px) 0 clamp(36px,4.4vw,72px);max-width:21ch;font-size:clamp(34px,4.4vw,68px);line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.ix-say .fade{color:rgba(240,237,230,.5)}
+.ix-list{border-top:1px solid rgba(240,237,230,.16)}
+.ix-row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto 48px;align-items:center;gap:clamp(20px,3vw,48px);padding:clamp(20px,2.2vw,30px) 0;border-bottom:1px solid rgba(240,237,230,.12);transition:opacity .4s ease}
+.ix-go{display:flex;flex-direction:column;gap:10px;color:var(--ink);text-decoration:none}
+.ix-go::after{content:"";position:absolute;inset:0;z-index:1;border-radius:6px}
+.ix-n{font-size:clamp(30px,3.1vw,48px);line-height:1.02;letter-spacing:-.035em;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.ix-d{max-width:48ch;font-size:15px;line-height:1.5;color:rgba(240,237,230,.72)}
+.ix-th{position:relative;z-index:2;display:flex;gap:8px}
+.ix-th a{position:relative;display:block;width:clamp(108px,10.4vw,164px);aspect-ratio:4/3;overflow:hidden;border-radius:4px;background:#161616;color:var(--ink);text-decoration:none}
+.ix-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.8) brightness(.82);transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s ease}
+.ix-cap{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;background:linear-gradient(to top,rgba(14,14,14,.86),rgba(14,14,14,0));font-size:11px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transform:translateY(6px);transition:opacity .3s ease,transform .3s ease}
+.ix-ar{grid-column:3;grid-row:1;display:grid;place-items:center;width:48px;height:48px;border:1px solid rgba(240,237,230,.35);border-radius:50%;font-size:18px;transition:background-color .3s ease,border-color .3s ease,transform .4s ease}
+@media(hover:hover){
+  .ix-list:hover .ix-row:not(:hover){opacity:.4}
+  .ix-row:hover .ix-n{transform:translateX(10px)}
+  .ix-row:hover .ix-th img{filter:none}
+  .ix-th a:hover img{transform:scale(1.07)}
+  .ix-th a:hover .ix-cap{opacity:1;transform:none}
+  .ix-row:hover .ix-ar{background:var(--red);border-color:var(--red);transform:translateX(4px)}
+}
+.ix-go:focus-visible{outline:none}
+.ix-go:focus-visible::after{outline:2px solid var(--red2);outline-offset:-2px}
+.ix-go:focus-visible .ix-n{transform:translateX(10px)}
+.ix-th a:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+.ix-th a:focus-visible img{filter:none}
+.ix-th a:focus-visible .ix-cap{opacity:1;transform:none}
+@media(max-width:760px){
+  .ix-row{grid-template-columns:minmax(0,1fr) 40px;gap:16px 14px;padding:22px 0 24px}
+  .ix-go{grid-column:1;grid-row:1}
+  .ix-ar{grid-column:2;width:40px;height:40px;font-size:16px}
+  .ix-th{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ix-th a{width:auto}
+  .ix-th img{filter:none}
 }
 .end-in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px 32px}
 .talk{display:inline-flex;flex-wrap:wrap;gap:0 10px;padding-block:10px;font-size:16px;color:var(--ink);text-decoration:none}
@@ -521,26 +533,11 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
     </div>
   </section>
 
-  <!-- Qué hago: fuera de la portada, en su propio espacio. En escritorio, las tres listas a la vista; en móvil, plegadas. -->
-  <section class="caps wrap" aria-labelledby="caps-t">
-    <h2 class="lab" id="caps-t">Qué hago</h2>
-    <div class="caps-g">
-      <details class="cap" open>
-        <summary><b>Audiovisual</b><span class="pl" aria-hidden="true"></span></summary>
-        <ul><li>Spots y vídeos de marca</li><li>Vídeos de empresa y de captación de talento</li><li>Contenido para redes</li><li>Eventos y podcast en vídeo</li><li>Guion, rodaje y montaje</li></ul>
-        <a class="cap-go" href="#grp-av">Ver los spots <span aria-hidden="true">→</span></a>
-      </details>
-      <details class="cap" open>
-        <summary><b>Diseño gráfico</b><span class="pl" aria-hidden="true"></span></summary>
-        <ul><li>Logotipo e identidad visual</li><li>Carteles y campañas gráficas</li><li>Ilustración y lettering</li><li>Piezas para redes</li><li>Aplicaciones: exterior, packaging y editorial</li></ul>
-        <a class="cap-go" href="#grp-dg">Ver el diseño <span aria-hidden="true">→</span></a>
-      </details>
-      <details class="cap" open>
-        <summary><b>Dirección de arte</b><span class="pl" aria-hidden="true"></span></summary>
-        <ul><li>Concepto y línea visual de campaña</li><li>Moodboard y referencias</li><li>Tratamiento fotográfico</li><li>Una misma estética en todas las piezas</li></ul>
-        <a class="cap-go" href="#dar-safia">Ver Dar Safia <span aria-hidden="true">→</span></a>
-      </details>
-    </div>
+  <!-- Qué hago: índice visual. Las filas se pintan desde los datos, en el mismo orden que los proyectos. -->
+  <section class="ix wrap" aria-labelledby="ix-t">
+    <h2 class="lab" id="ix-t">Qué hago</h2>
+    <p class="ix-say serif" data-r>Pienso la idea y la imagen, <span class="fade">y la llevo a vídeo, foto o diseño.</span></p>
+    <div class="ix-list" id="ixlist" data-r></div>
   </section>
 
   <section id="proyectos" aria-label="Proyectos seleccionados">
@@ -622,7 +619,7 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
   /* Fuente única de datos. Para cambiar de plataforma: videoProvider 'vimeo' o 'youtube' + videoId; 'file' + videoSrc sirve el MP4 propio. */
   const PENDING = null;
   const work = [
-    { slug: 'paco-peyma', group: 'Audiovisual', kind: 'spot', teamwork: true, status: 'revision', title: 'Paco Peyma', client: 'One Telecom', piece: 'Spot de captación de talento', year: PENDING, duration: '0:50',
+    { slug: 'paco-peyma', thumb: 'media/th-paco.jpg', short: 'One Telecom', group: 'Audiovisual', kind: 'spot', teamwork: true, status: 'revision', title: 'Paco Peyma', client: 'One Telecom', piece: 'Spot de captación de talento', year: PENDING, duration: '0:50',
       roles: ['Guion', 'Dirección', 'Montaje'], ghost: 'Paco Peyma', bg: '#121619',
       /* En la portada, una sola tarjeta para la campaña: Paco Peyma lleva a Ana López. */
       homeTitle: 'One Telecom — Paco Peyma y Ana López', line: 'Campaña · 2 spots · Guion · Dirección · Montaje',
@@ -657,7 +654,7 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
       frames: [['media/f-ana-1.jpg', 'Ana atiende una llamada con un café en casa'], ['media/f-ana-2.jpg', 'Ana trabaja con el portátil en casa'], ['media/f-ana-3.jpg', 'Ana saluda a una persona en la oficina'],
         ['media/f-ana-4.jpg', 'Ana habla por teléfono al aire libre'], ['media/f-ana-5.jpg', 'Ana entrena con mancuernas'], ['media/f-ana-6.jpg', 'Ana camina bajo un arco al atardecer']],
       team: 'Cámara y montaje: nombres por confirmar', sibling: 'paco-peyma' },
-    { slug: 'navidad-2025', group: 'Audiovisual', kind: 'spot', status: 'revision', title: 'Navidad 2025', client: 'Grupo Caliche', piece: 'Spot de Navidad', year: '2025', duration: '0:24',
+    { slug: 'navidad-2025', thumb: 'media/th-navidad.jpg', short: 'Navidad 2025', group: 'Audiovisual', kind: 'spot', status: 'revision', title: 'Navidad 2025', client: 'Grupo Caliche', piece: 'Spot de Navidad', year: '2025', duration: '0:24',
       roles: ['Guion', 'Dirección', 'Grabación', 'Montaje'], ghost: 'Navidad', bg: '#1A1411', line: 'Spot · Guion · Dirección · Grabación · Montaje',
       poster: 'media/loop-navidad-hd.jpg', loop: 'media/loop-navidad-hd.mp4', loopSm: 'media/loop-navidad-sm.mp4', still: 'media/poster-navidad.jpg',
       videoProvider: 'vimeo', videoSrc: '', videoId: '1248108261',
@@ -675,7 +672,7 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
       frames: [['media/f-navidad-1.jpg', 'Un niño juega con un camión de juguete de Caliche'], ['media/f-navidad-2.jpg', 'La abuela pregunta al niño por su deseo de Navidad'], ['media/f-navidad-4.jpg', 'Camión de Grupo Caliche en carretera, en plano aéreo'],
         ['media/f-navidad-cabina.jpg', 'El conductor al volante, desde dentro de la cabina'], ['media/f-navidad-5.jpg', 'Un agricultor entrega verduras al conductor'], ['media/f-navidad-6.jpg', 'Mesa de Navidad preparada para la cena']],
       note: 'Proyecto hecho de principio a fin por mí.' },
-    { slug: 'plan-cooper', group: 'Audiovisual', kind: 'spot', teamwork: true, status: 'revision', title: 'Plan Cooper', client: 'Plan Cooper', piece: 'Campaña audiovisual para redes', year: null, duration: '1:11',
+    { slug: 'plan-cooper', thumb: 'media/th-plancooper.jpg', short: 'Plan Cooper', group: 'Audiovisual', kind: 'spot', teamwork: true, status: 'revision', title: 'Plan Cooper', client: 'Plan Cooper', piece: 'Campaña audiovisual para redes', year: null, duration: '1:11',
       roles: ['Estrategia creativa', 'Storytelling', 'Comunicación audiovisual'], ghost: 'Plan Cooper', bg: '#0F1424', line: 'Serie para redes · Estrategia creativa · Storytelling',
       /* Previa provisional hecha con dos fotogramas reales (acercamiento lento); se sustituye por un loop del vídeo cuando llegue el original. */
       poster: 'media/loop-pc2-hd.jpg', loop: 'media/loop-pc2-hd.mp4', loopSm: 'media/loop-pc2-sm.mp4', still: 'media/pc-still.jpg',
@@ -695,7 +692,7 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
       desarrollo: { lab: 'Desarrollo', title: 'Una serie para redes', text: 'La campaña se planteó como una serie de 15 piezas para redes, sobre todo Instagram, construida sobre los tres pilares de Plan Cooper: deporte, nutrición y psicología. Con Marcus Cooper y el nutricionista deportivo Alejandro Bendito, combina mensajes directos a cámara, recursos gráficos y situaciones cotidianas en formato vertical, pensada para enganchar en los primeros segundos y llevar de una necesidad reconocible a una solución.' },
       frames: [['media/pc-1-intro.jpg', 'Cabecera animada con el texto «Sentirte bien empieza aquí»'], ['media/pc-2-muelle.jpg', 'Marcus Cooper estira los brazos en un embarcadero'], ['media/pc-3-terapia.jpg', 'Rótulo animado «Terapia psicológica» sobre Marcus Cooper'],
         ['media/pc-4-graficos.jpg', 'Gráficos animados a los lados de Marcus Cooper'], ['media/pc-5-lago.jpg', 'Marcus Cooper en el embarcadero, frente al lago'], ['media/pc-6-logo.jpg', 'Logotipo de Plan Cooper']] },
-    { slug: 'el-rubio-360', group: 'Fotografía', kind: 'photo', title: 'El Rubio 360º', client: 'El Rubio 360º', piece: 'Fotografía gastronómica',
+    { slug: 'el-rubio-360', thumbs: ['media/th-er-1.jpg', 'media/th-er-2.jpg', 'media/th-er-3.jpg'], short: 'El Rubio 360º', group: 'Fotografía', kind: 'photo', title: 'El Rubio 360º', client: 'El Rubio 360º', piece: 'Fotografía gastronómica',
       roles: ['Producción', 'Fotografía'], ghost: 'El Rubio', bg: '#141A1D', line: 'Fotografía gastronómica · Producción fotográfica',
       hook: 'Cocina mediterránea frente al Mar Menor.',
       /* Previa en movimiento hecha con cuatro de las fotos (acercamientos lentos y fundidos); el bucle no tiene corte. */
@@ -714,7 +711,7 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
         [['media/er-servicio.jpg', 'Una persona con camisa blanca sostiene un plato de arroz con pescado junto al mar', 1.5], ['media/er-servicio-v.jpg', 'El mismo plato, en vertical, sostenido frente al agua', 0.666]],
         [['media/er-blanco.jpg', 'Botella de vino blanco y una copa junto a una cazuela de pescado y marisco', 1.523]],
         [['media/er-helado.jpg', 'Dos bolas de helado con cucuruchos en un cuenco dorado, frente al mar', 2.083], ['media/er-copa.jpg', 'Copa negra con helado de vainilla y de chocolate, en el borde de la mesa frente al mar', 1.618]]] } },
-    { slug: 'dar-safia', group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', title: 'Un mundo a otro ritmo', client: 'Dar Safia', piece: 'Propuesta de campaña fotográfica',
+    { slug: 'dar-safia', thumb: 'media/th-darsafia.jpg', short: 'Dar Safia', group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', title: 'Un mundo a otro ritmo', client: 'Dar Safia', piece: 'Propuesta de campaña fotográfica',
       roles: ['Concepto', 'Dirección de arte', 'Tratamiento fotográfico'], ghost: 'Dar Safia', bg: '#1C150F',
       poster: 'media/ds-triptico.jpg', pos: '50% 46%', cover: 'media/ds-cartel-1.jpg', coverPos: '50% 100%', line: 'Campaña fotográfica · Dirección de arte', context: 'Proyecto académico', note: 'Proyecto académico sobre un restaurante real.',
       summary: 'Propuesta de campaña y tratamiento fotográfico para Dar Safia, un restaurante árabe de Alicante.',
@@ -733,7 +730,7 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
       gallery: { lab: 'Referencias y aplicaciones', title: 'El mundo de Dar Safia', rows: [
         [['media/ds-referencias.jpg', 'Moodboard de referencias: comida, lámparas, patios y salones árabes con luz cálida', 1.827, 'Referencias: luz dorada, vapor, cerámica, madera y espacios íntimos.'], ['media/ds-referencias-2.jpg', 'Referencias de caligrafía, celosías y libros antiguos', 2.021]],
         [['media/ds-aplicaciones.jpg', 'Aplicaciones de la campaña en el perfil de Instagram y en historias', 2.117, 'La campaña en redes.']]] }, },
-    { slug: 'caliche-logotipo', group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', size: 's', title: 'Lo importante no se mueve solo', client: 'Caliche', piece: 'Logotipo tipográfico',
+    { slug: 'caliche-logotipo', thumb: 'media/th-caliche.jpg', short: 'Caliche', group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', size: 's', title: 'Lo importante no se mueve solo', client: 'Caliche', piece: 'Logotipo tipográfico',
       roles: ['Logotipo', 'Tipografía', 'Cartel'], ghost: 'Caliche', bg: '#A8302B',
       poster: 'media/ca-cartel.jpg', pos: '50% 50%', card: 'media/ca-card.jpg', line: 'Logotipo tipográfico · Cartel', context: 'Proyecto académico', note: 'Ejercicio académico: no es la identidad oficial de Caliche.',
       summary: 'Un logotipo tipográfico para Caliche y la pieza de campaña que nace de él.',
@@ -752,7 +749,7 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
         [['media/ca-referencias.jpg', 'Referencias: carteles constructivistas, el cartel Normandie y el logotipo de FedEx', 3.293]],
         [['media/ca-valla.jpg', 'La pieza en una valla publicitaria', 1.87], ['media/ca-marquesina.jpg', 'La pieza en una marquesina de noche', 1.745]],
         [['media/ca-camion.jpg', 'La pieza en la lona de un camión', 2.189]]] }, },
-    { slug: 'civismo', group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', size: 's', title: 'No le pases tu marrón', client: 'Campaña de civismo', piece: 'Campaña ilustrada', cardLab: 'Campaña ilustrada de civismo', homeTitle: 'No le pases tu marrón', line: 'Campaña de civismo · Ilustración · Lettering',
+    { slug: 'civismo', thumb: 'media/th-civismo.jpg', short: 'Civismo', group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', size: 's', title: 'No le pases tu marrón', client: 'Campaña de civismo', piece: 'Campaña ilustrada', cardLab: 'Campaña ilustrada de civismo', homeTitle: 'No le pases tu marrón', line: 'Campaña de civismo · Ilustración · Lettering',
       roles: ['Ilustración', 'Lettering', 'Campaña gráfica'], ghost: 'Monstruos', bg: '#F2B705',
       poster: 'media/il-triptico.jpg', pos: '50% 50%', card: 'media/il-card-basura.jpg', cardShade: 'deep', nextImg: 'media/il-next.jpg', nextPos: '50% 55%', context: 'Proyecto académico', brand: 'Ayuntamiento de Murcia (propuesta)', note: 'Proyecto académico: no es una campaña del Ayuntamiento de Murcia.',
       summary: 'Una campaña ilustrada de civismo que convierte tres malos hábitos en monstruos para que no se puedan ignorar.',
@@ -849,11 +846,11 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
     'para-productora': { order: ['Audiovisual', 'Fotografía', 'Diseño gráfico y dirección de arte'] },
     'para-agencia': { order: ['Diseño gráfico y dirección de arte', 'Fotografía', 'Audiovisual'] }
   };
-  /* Cada grupo con su ancla y su lenguaje: a sangre (paneles) o en galería. */
+  /* Cada grupo con su ancla y su lenguaje: a sangre (paneles) o en galería. «say» es su línea en «Qué hago». */
   const GROUPS = {
-    'Audiovisual': { id: 'grp-av', layout: 'panels' },
-    'Fotografía': { id: 'grp-ft', layout: 'panels' },
-    'Diseño gráfico y dirección de arte': { id: 'grp-dg', layout: 'gallery', note: 'Proyectos académicos' }
+    'Audiovisual': { id: 'grp-av', layout: 'panels', say: 'Spots, campañas de marca y series para redes. Guion, dirección y montaje.' },
+    'Fotografía': { id: 'grp-ft', layout: 'panels', say: 'Fotografía gastronómica: el plato, la luz natural y el lugar.' },
+    'Diseño gráfico y dirección de arte': { id: 'grp-dg', layout: 'gallery', note: 'Proyectos académicos', say: 'Logotipo, carteles, ilustración y la línea visual de una campaña.' }
   };
   let variant = null;
   try { variant = sessionStorage.getItem('mb-variant'); } catch (e) { variant = null; }
@@ -876,7 +873,23 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
     });
     document.getElementById('panels').innerHTML = out.join('');
     setupLoops(document.getElementById('panels'));
+    renderIndex();
   };
+  /* «Qué hago»: una fila por grupo, en el mismo orden que los paneles. La fila lleva al grupo; cada miniatura, a su caso. */
+  function renderIndex() {
+    const el = document.getElementById('ixlist');
+    if (!el) return;
+    const groups = [...new Set(ordered().map(p => p.group))];
+    el.innerHTML = groups.map(g => {
+      const gc = GROUPS[g];
+      const th = ordered().filter(p => p.group === g && p.home !== false).flatMap(p => (p.thumbs || (p.thumb ? [p.thumb] : [])).map(t => [t, p])).slice(0, 3);
+      return `<div class="ix-row">
+        <a class="ix-go" href="#${gc.id}"><span class="ix-n">${g}</span><span class="ix-d">${gc.say}</span></a>
+        <div class="ix-th">${th.map(([t, p]) => `<a href="#${p.slug}" aria-label="Ver el caso «${p.short || fullName(p)}»"><img src="${t}" alt="" width="480" height="360" loading="lazy"><span class="ix-cap" aria-hidden="true">${p.short || fullName(p)}</span></a>`).join('')}</div>
+        <span class="ix-ar" aria-hidden="true">→</span>
+      </div>`;
+    }).join('');
+  }
   renderPanels();
 
   /* Siguiente caso: el que viene después en el orden vigente; del último se vuelve al primero. */
@@ -1199,13 +1212,6 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
   };
 
 
-  /* «Qué hago»: en escritorio las listas están siempre abiertas; en móvil empiezan plegadas y se abren al tocar. */
-  const capsMq = window.matchMedia('(max-width: 900px)');
-  const caps = [...document.querySelectorAll('.cap')];
-  const syncCaps = () => caps.forEach(d => { d.open = !capsMq.matches; d.querySelector('summary').tabIndex = capsMq.matches ? 0 : -1; });
-  caps.forEach(d => d.querySelector('summary').addEventListener('click', (e) => { if (!capsMq.matches) e.preventDefault(); }));
-  syncCaps();
-  if (capsMq.addEventListener) capsMq.addEventListener('change', syncCaps);
   pp.addEventListener('click', () => setMotion(!motionOff, true));
   setMotion(motionOff, false);
 
