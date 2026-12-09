@@ -466,6 +466,11 @@ html.lb-on{overflow:hidden}
 .prin b{display:block;margin-bottom:8px;font-family:var(--serif);font-weight:400;font-size:26px}
 .prin p{margin:0;color:rgba(240,237,230,.82)}
 @media(max-width:720px){.gal .r{flex-direction:column}.gal figure{flex:none;width:100%}}
+/* Serie fotográfica: mismo hueco entre filas que entre fotos, como una hoja de contactos. */
+.gal.ph{gap:8px}
+.gal.ph img{border-radius:4px}
+@media(max-width:720px){.gal.ph .r{gap:8px}}
+.trio .dec h4{font-size:clamp(24px,2.3vw,30px)}
 /* Etiquetas que hacen de encabezado: misma apariencia que .lab. */
 h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;line-height:1.6}
 .cv h3.lab{margin-bottom:14px}
@@ -690,6 +695,25 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
       desarrollo: { lab: 'Desarrollo', title: 'Una serie para redes', text: 'La campaña se planteó como una serie de 15 piezas para redes, sobre todo Instagram, construida sobre los tres pilares de Plan Cooper: deporte, nutrición y psicología. Con Marcus Cooper y el nutricionista deportivo Alejandro Bendito, combina mensajes directos a cámara, recursos gráficos y situaciones cotidianas en formato vertical, pensada para enganchar en los primeros segundos y llevar de una necesidad reconocible a una solución.' },
       frames: [['media/pc-1-intro.jpg', 'Cabecera animada con el texto «Sentirte bien empieza aquí»'], ['media/pc-2-muelle.jpg', 'Marcus Cooper estira los brazos en un embarcadero'], ['media/pc-3-terapia.jpg', 'Rótulo animado «Terapia psicológica» sobre Marcus Cooper'],
         ['media/pc-4-graficos.jpg', 'Gráficos animados a los lados de Marcus Cooper'], ['media/pc-5-lago.jpg', 'Marcus Cooper en el embarcadero, frente al lago'], ['media/pc-6-logo.jpg', 'Logotipo de Plan Cooper']] },
+    { slug: 'el-rubio-360', group: 'Fotografía', kind: 'photo', title: 'El Rubio 360º', client: 'El Rubio 360º', piece: 'Fotografía gastronómica',
+      roles: ['Producción', 'Fotografía'], ghost: 'El Rubio', bg: '#141A1D', line: 'Fotografía gastronómica · Producción fotográfica',
+      hook: 'Cocina mediterránea frente al Mar Menor.',
+      /* Previa en movimiento hecha con cuatro de las fotos (acercamientos lentos y fundidos); el bucle no tiene corte. */
+      poster: 'media/er-loop-hd.jpg', loop: 'media/er-loop-hd.mp4', loopSm: 'media/er-loop-sm.mp4',
+      summary: 'Producción fotográfica gastronómica para El Rubio 360º, un restaurante donde la cocina mediterránea y el paisaje del Mar Menor comparten protagonismo.',
+      place: 'Mar Menor',
+      premise: 'Disfrutar de la buena cocina en un entorno privilegiado.',
+      ctx: ['El proyecto.', 'Transmitir la calidad, la elegancia y la identidad del restaurante. Una propuesta visual que va más allá del producto gastronómico para transmitir la esencia de la experiencia.'],
+      pillars: { lab: 'En cada imagen', items: ['La cuidada presentación de los platos.', 'La luz natural.', 'El mar como telón de fondo.'] },
+      hero: ['media/er-caldero.jpg', 'Un cucharón de arroz sobre el caldero de hierro, en su cesta de esparto, con el Mar Menor al fondo', 1.5],
+      /* Filas justificadas: [imagen, texto alternativo, proporción]. Se alternan una foto sola y una pareja. */
+      gallery: { lab: 'La serie', rows: [
+        [['media/er-bogavante.jpg', 'Cazuela de bogavante con almejas y cebollino, junto al mar', 1.571]],
+        [['media/er-cenital.jpg', 'Plato de arroz con una tajada de pescado, visto desde arriba, con el agua al fondo', 0.641], ['media/er-emplatado.jpg', 'Se sirve el arroz en el plato, junto al caldero en su cesta y una fuente de pescado', 1.645]],
+        [['media/er-vino.jpg', 'Copa de vino tinto junto a un plato de arroz con pescado, frente al mar', 1.838]],
+        [['media/er-servicio.jpg', 'Una persona con camisa blanca sostiene un plato de arroz con pescado junto al mar', 1.5], ['media/er-servicio-v.jpg', 'El mismo plato, en vertical, sostenido frente al agua', 0.666]],
+        [['media/er-blanco.jpg', 'Botella de vino blanco y una copa junto a una cazuela de pescado y marisco', 1.523]],
+        [['media/er-helado.jpg', 'Dos bolas de helado con cucuruchos en un cuenco dorado, frente al mar', 2.083], ['media/er-copa.jpg', 'Copa negra con helado de vainilla y de chocolate, en el borde de la mesa frente al mar', 1.618]]] } },
     { slug: 'dar-safia', group: 'Diseño gráfico y dirección de arte', kind: 'design', origin: 'aca', title: 'Un mundo a otro ritmo', client: 'Dar Safia', piece: 'Propuesta de campaña fotográfica',
       roles: ['Concepto', 'Dirección de arte', 'Tratamiento fotográfico'], ghost: 'Dar Safia', bg: '#1C150F',
       poster: 'media/ds-triptico.jpg', pos: '50% 46%', cover: 'media/ds-cartel-1.jpg', coverPos: '50% 100%', line: 'Campaña fotográfica · Dirección de arte', context: 'Proyecto académico', note: 'Proyecto académico sobre un restaurante real.',
@@ -822,15 +846,21 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
 
   /* Misma marca, selección contextualizada: #para-productora pone delante los spots; #para-agencia, la dirección de arte y la identidad. */
   const VARIANTS = {
-    'para-productora': { order: ['Audiovisual', 'Diseño gráfico y dirección de arte'] },
-    'para-agencia': { order: ['Diseño gráfico y dirección de arte', 'Audiovisual'] }
+    'para-productora': { order: ['Audiovisual', 'Fotografía', 'Diseño gráfico y dirección de arte'] },
+    'para-agencia': { order: ['Diseño gráfico y dirección de arte', 'Fotografía', 'Audiovisual'] }
+  };
+  /* Cada grupo con su ancla y su lenguaje: a sangre (paneles) o en galería. */
+  const GROUPS = {
+    'Audiovisual': { id: 'grp-av', layout: 'panels' },
+    'Fotografía': { id: 'grp-ft', layout: 'panels' },
+    'Diseño gráfico y dirección de arte': { id: 'grp-dg', layout: 'gallery', note: 'Proyectos académicos' }
   };
   let variant = null;
   try { variant = sessionStorage.getItem('mb-variant'); } catch (e) { variant = null; }
   /* Orden vigente (según la variante): lo usan los paneles y el «siguiente caso». */
   const ordered = () => {
     const v = VARIANTS[variant];
-    const order = v ? v.order : ['Audiovisual', 'Diseño gráfico y dirección de arte'];
+    const order = v ? v.order : ['Audiovisual', 'Fotografía', 'Diseño gráfico y dirección de arte'];
     return order.flatMap(g => shown.filter(w => w.group === g));
   };
   /* Dos lenguajes: el audiovisual, a sangre y en movimiento (el primero, más grande); el diseño, en galería. */
@@ -839,9 +869,9 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
     const groups = [...new Set(ordered().map(p => p.group))];
     groups.forEach(g => {
       const list = ordered().filter(p => p.group === g && p.home !== false);
-      const av = g === 'Audiovisual';
-      out.push(`<h2 class="grp wrap lab" id="${av ? 'grp-av' : 'grp-dg'}"><span>${g}</span>${av ? '' : '<span>Proyectos académicos</span>'}</h2>`);
-      if (av) list.forEach((p, i) => out.push(panel(p, i === 0)));
+      const gc = GROUPS[g];
+      out.push(`<h2 class="grp wrap lab" id="${gc.id}"><span>${g}</span>${gc.note ? `<span>${gc.note}</span>` : ''}</h2>`);
+      if (gc.layout === 'panels') list.forEach((p, i) => out.push(panel(p, i === 0 && g === 'Audiovisual')));
       else out.push(`<div class="wk wrap">${list.map((p, i) => gItem(p, i === 0)).join('')}</div>`);
     });
     document.getElementById('panels').innerHTML = out.join('');
@@ -917,6 +947,43 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
         <div class="gal">${p.gallery.rows.map(r => `<div class="r">${r.map(fig).join('')}</div>`).join('')}</div>
       </div>
     </section>` : ''}
+    ${endnote(p)}
+    ${nextPanel(p)}`;
+  };
+
+  /* Fotografía: la serie manda. Imagen principal, ficha, la idea en pocas líneas y las fotos en filas justificadas, todas a la misma altura. */
+  const photoView = (p) => {
+    const [hs, ha, hr] = p.hero;
+    const fig = (f) => `<figure style="--a:${f[2]}"><img src="${f[0]}" alt="${f[1]}" loading="lazy" width="${f[2] >= 1 ? 2000 : Math.round(2000 * f[2])}" height="${f[2] >= 1 ? Math.round(2000 / f[2]) : 2000}"></figure>`;
+    return `
+    <section class="case-h">
+      <span class="bg" aria-hidden="true">${p.ghost}</span>
+      <p class="lab" style="position:relative;margin:0"><a href="#inicio" style="text-decoration:none">Inicio</a> / <a href="#proyectos" style="text-decoration:none">Proyectos</a> / <span class="red">${fullName(p)} — ${p.piece}</span></p>
+      <h1 class="serif it" tabindex="-1">${p.title}</h1>
+      <p class="sum">${p.summary}</p>
+    </section>
+    <section class="wrap" style="padding-block:clamp(40px,5vw,72px)">
+      <figure class="dhero" style="--a:${hr}"><img src="${hs}" alt="${ha}" width="2000" height="${Math.round(2000 / hr)}"></figure>
+    </section>
+    <section class="ficha"><dl>
+      <div><dt class="lab">Cliente</dt><dd>${p.client}</dd></div>
+      <div><dt class="lab">Pieza</dt><dd>${p.piece}</dd></div>
+      <div><dt class="lab">Mis funciones</dt><dd>${p.roles.join(' · ')}</dd></div>
+      ${p.place ? `<div><dt class="lab">Lugar</dt><dd>${p.place}</dd></div>` : ''}
+    </dl></section>
+    <section class="sec idea" style="border-top:0">
+      <div class="box" data-r>
+        <div class="lead2"><div><h2 class="lab red">La idea</h2><p class="quote serif">${p.premise}</p></div><p class="ctx"><b>${p.ctx[0]}</b> ${p.ctx[1]}</p></div>
+        ${p.pillars ? `<h3 class="lab red more-h">${p.pillars.lab}</h3>
+        <div class="grid3 trio">${p.pillars.items.map((t, i) => `<article class="dec"><span class="n" aria-hidden="true">${i + 1}</span><h4>${t}</h4></article>`).join('')}</div>` : ''}
+      </div>
+    </section>
+    <section class="sec">
+      <div class="box" style="max-width:1240px">
+        <h2 class="lab red" style="margin-bottom:24px" data-r>${p.gallery.lab}</h2>
+        <div class="gal ph">${p.gallery.rows.map(r => `<div class="r" data-r>${r.map(fig).join('')}</div>`).join('')}</div>
+      </div>
+    </section>
     ${endnote(p)}
     ${nextPanel(p)}`;
   };
@@ -1186,6 +1253,12 @@ h2.lab,h3.lab{margin:0;font-weight:400;font-size:12.5px;letter-spacing:.15em;lin
     } else if (p && p.kind === 'design') {
       views.spot.innerHTML = designView(p);
       armZoom(views.spot);
+      enterCase('spot');
+      setMeta(`${fullName(p, ' · ')} — ${p.piece} | Mohammed Benaini`, p.summary);
+    } else if (p && p.kind === 'photo') {
+      views.spot.innerHTML = photoView(p);
+      armZoom(views.spot);
+      setupLoops(views.spot);
       enterCase('spot');
       setMeta(`${fullName(p, ' · ')} — ${p.piece} | Mohammed Benaini`, p.summary);
     } else {
